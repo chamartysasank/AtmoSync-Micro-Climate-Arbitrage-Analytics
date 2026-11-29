@@ -1,0 +1,2698 @@
+[0m17:17:29.338557 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF5680F10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF5744610>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF5746510>]}
+
+
+============================== 17:17:29.338557 | 86a2bf86-b9f6-41ce-9535-31603a887d4c ==============================
+[0m17:17:29.338557 [info ] [MainThread]: Running with dbt=1.12.7
+[0m17:17:29.338557 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': '.', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt build --profiles-dir . --target duckdb', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'D:\\sasank personal\\infotact\\AtmoSync_Control_Center_No_Branding\\AtmoSync\\dbt_project\\logs'}
+[0m17:17:29.540456 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF57C0190>]}
+[0m17:17:29.571802 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF0E2D9D0>]}
+[0m17:17:29.571802 [info ] [MainThread]: Registered adapter: duckdb=1.11.1
+[0m17:17:29.743793 [debug] [MainThread]: checksum: 4c178ee26473e465cdb7647fdfc7437f4242fed24aefc9e1de8d91abcefbeefd, vars: {}, profile: atmosync, target: duckdb, version: 1.12.7
+[0m17:17:29.743793 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m17:17:29.743793 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF5672790>]}
+[0m17:17:31.695982 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `relationships` defined on 'stg_sensor_events'
+in package 'atmosync' (models\schema.yml). Arguments to generic tests should be
+nested under the `arguments` property.
+[0m17:17:31.695982 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF5F911D0>]}
+[0m17:17:31.947474 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF5689F10>]}
+[0m17:17:32.024333 [debug] [MainThread]: Wrote artifact WritableManifest to D:\sasank personal\infotact\AtmoSync_Control_Center_No_Branding\AtmoSync\dbt_project\target\manifest.json
+[0m17:17:32.040109 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\sasank personal\infotact\AtmoSync_Control_Center_No_Branding\AtmoSync\dbt_project\target\semantic_manifest.json
+[0m17:17:32.066007 [debug] [MainThread]: Wrote artifact OsiDocument to D:\sasank personal\infotact\AtmoSync_Control_Center_No_Branding\AtmoSync\dbt_project\target\osi_document.json
+[0m17:17:32.093147 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF606BC50>]}
+[0m17:17:32.093147 [info ] [MainThread]: Found 17 models, 35 data tests, 6 sources, 517 macros
+[0m17:17:32.099145 [info ] [MainThread]: 
+[0m17:17:32.099145 [info ] [MainThread]: Concurrency: 4 threads (target='duckdb')
+[0m17:17:32.100145 [info ] [MainThread]: 
+[0m17:17:32.101147 [debug] [MainThread]: Acquiring new duckdb connection 'master'
+[0m17:17:32.106145 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_atmosync'
+[0m17:17:34.176931 [debug] [ThreadPool]: Using duckdb connection "list_atmosync"
+[0m17:17:34.176931 [debug] [ThreadPool]: On list_atmosync: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "connection_name": "list_atmosync"} */
+
+    
+    select schema_name
+    from system.information_schema.schemata
+    
+    where lower(catalog_name) = '"atmosync"'
+    
+  
+  
+[0m17:17:34.176931 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:17:34.196399 [debug] [ThreadPool]: SQL status: OK in 0.017 seconds
+[0m17:17:34.196399 [debug] [ThreadPool]: On list_atmosync: Close
+[0m17:17:34.196399 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_atmosync, now create_atmosync_analytics)
+[0m17:17:34.196399 [debug] [ThreadPool]: Creating schema "database: "atmosync"
+schema: "analytics"
+"
+[0m17:17:34.196399 [debug] [ThreadPool]: Using duckdb connection "create_atmosync_analytics"
+[0m17:17:34.196399 [debug] [ThreadPool]: On create_atmosync_analytics: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "connection_name": "create_atmosync_analytics"} */
+
+    
+        select type from duckdb_databases()
+        where lower(database_name)='atmosync'
+        and type != 'duckdb'
+    
+  
+[0m17:17:34.196399 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m17:17:34.196399 [debug] [ThreadPool]: SQL status: OK in 0.001 seconds
+[0m17:17:34.196399 [debug] [ThreadPool]: Using duckdb connection "create_atmosync_analytics"
+[0m17:17:34.196399 [debug] [ThreadPool]: On create_atmosync_analytics: BEGIN
+[0m17:17:34.196399 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:17:34.196399 [debug] [ThreadPool]: Using duckdb connection "create_atmosync_analytics"
+[0m17:17:34.196399 [debug] [ThreadPool]: On create_atmosync_analytics: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "connection_name": "create_atmosync_analytics"} */
+
+    
+    
+        create schema if not exists "atmosync"."analytics"
+    
+[0m17:17:34.196399 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:17:34.196399 [debug] [ThreadPool]: On create_atmosync_analytics: COMMIT
+[0m17:17:34.196399 [debug] [ThreadPool]: Using duckdb connection "create_atmosync_analytics"
+[0m17:17:34.196399 [debug] [ThreadPool]: On create_atmosync_analytics: COMMIT
+[0m17:17:34.196399 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m17:17:34.196399 [debug] [ThreadPool]: On create_atmosync_analytics: Close
+[0m17:17:34.212108 [debug] [ThreadPool]: Acquiring new duckdb connection 'list_atmosync_analytics'
+[0m17:17:34.215222 [debug] [ThreadPool]: Using duckdb connection "list_atmosync_analytics"
+[0m17:17:34.216222 [debug] [ThreadPool]: On list_atmosync_analytics: BEGIN
+[0m17:17:34.216222 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:17:34.216222 [debug] [ThreadPool]: SQL status: OK in 0.000 seconds
+[0m17:17:34.217222 [debug] [ThreadPool]: Using duckdb connection "list_atmosync_analytics"
+[0m17:17:34.217222 [debug] [ThreadPool]: On list_atmosync_analytics: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "connection_name": "list_atmosync_analytics"} */
+select
+      'atmosync' as database,
+      table_name as name,
+      table_schema as schema,
+      CASE table_type
+        WHEN 'BASE TABLE' THEN 'table'
+        WHEN 'VIEW' THEN 'view'
+        WHEN 'LOCAL TEMPORARY' THEN 'table'
+        END as type
+    from system.information_schema.tables
+    where lower(table_schema) = 'analytics'
+    and lower(table_catalog) = 'atmosync'
+  
+[0m17:17:34.219222 [debug] [ThreadPool]: SQL status: OK in 0.002 seconds
+[0m17:17:34.221208 [debug] [ThreadPool]: On list_atmosync_analytics: ROLLBACK
+[0m17:17:34.221208 [debug] [ThreadPool]: On list_atmosync_analytics: Close
+[0m17:17:34.222221 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF6213050>]}
+[0m17:17:34.223222 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:17:34.223222 [debug] [MainThread]: On master: BEGIN
+[0m17:17:34.223222 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m17:17:34.223222 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:17:34.224222 [debug] [MainThread]: On master: COMMIT
+[0m17:17:34.224222 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:17:34.225222 [debug] [MainThread]: On master: COMMIT
+[0m17:17:34.225222 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:17:34.226224 [debug] [MainThread]: On master: Close
+[0m17:17:34.227223 [debug] [Thread-1 (]: Began running node model.atmosync.stg_commodities
+[0m17:17:34.227223 [debug] [Thread-2 (]: Began running node model.atmosync.stg_containers
+[0m17:17:34.227223 [debug] [Thread-3 (]: Began running node model.atmosync.stg_locations
+[0m17:17:34.227223 [debug] [Thread-4 (]: Began running node model.atmosync.stg_market_prices
+[0m17:17:34.227223 [info ] [Thread-1 (]: 1 of 52 START sql view model analytics.stg_commodities ......................... [RUN]
+[0m17:17:34.227223 [info ] [Thread-2 (]: 2 of 52 START sql view model analytics.stg_containers .......................... [RUN]
+[0m17:17:34.227223 [info ] [Thread-3 (]: 3 of 52 START sql view model analytics.stg_locations ........................... [RUN]
+[0m17:17:34.227223 [info ] [Thread-4 (]: 4 of 52 START sql view model analytics.stg_market_prices ....................... [RUN]
+[0m17:17:34.227223 [debug] [Thread-1 (]: Acquiring new duckdb connection 'model.atmosync.stg_commodities'
+[0m17:17:34.227223 [debug] [Thread-2 (]: Acquiring new duckdb connection 'model.atmosync.stg_containers'
+[0m17:17:34.227223 [debug] [Thread-3 (]: Acquiring new duckdb connection 'model.atmosync.stg_locations'
+[0m17:17:34.227223 [debug] [Thread-4 (]: Acquiring new duckdb connection 'model.atmosync.stg_market_prices'
+[0m17:17:34.227223 [debug] [Thread-1 (]: Began compiling node model.atmosync.stg_commodities
+[0m17:17:34.227223 [debug] [Thread-2 (]: Began compiling node model.atmosync.stg_containers
+[0m17:17:34.227223 [debug] [Thread-3 (]: Began compiling node model.atmosync.stg_locations
+[0m17:17:34.227223 [debug] [Thread-4 (]: Began compiling node model.atmosync.stg_market_prices
+[0m17:17:34.227223 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync.stg_commodities"
+[0m17:17:34.243174 [debug] [Thread-2 (]: Writing injected SQL for node "model.atmosync.stg_containers"
+[0m17:17:34.243174 [debug] [Thread-3 (]: Writing injected SQL for node "model.atmosync.stg_locations"
+[0m17:17:34.246201 [debug] [Thread-4 (]: Writing injected SQL for node "model.atmosync.stg_market_prices"
+[0m17:17:34.246201 [debug] [Thread-3 (]: Began executing node model.atmosync.stg_locations
+[0m17:17:34.246201 [debug] [Thread-1 (]: Began executing node model.atmosync.stg_commodities
+[0m17:17:34.246201 [debug] [Thread-4 (]: Began executing node model.atmosync.stg_market_prices
+[0m17:17:34.246201 [debug] [Thread-2 (]: Began executing node model.atmosync.stg_containers
+[0m17:17:34.246201 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_locations"
+[0m17:17:34.246201 [debug] [Thread-3 (]: On model.atmosync.stg_locations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_locations"} */
+select database_name, type from duckdb_databases()
+[0m17:17:34.246201 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m17:17:34.256615 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.259684 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_locations"
+[0m17:17:34.260219 [debug] [Thread-3 (]: On model.atmosync.stg_locations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_locations"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('atmosync')
+                      and lower(schema_name) = lower('analytics')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:17:34.260219 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.281012 [debug] [Thread-3 (]: Writing runtime sql for node "model.atmosync.stg_locations"
+[0m17:17:34.281012 [debug] [Thread-2 (]: Writing runtime sql for node "model.atmosync.stg_containers"
+[0m17:17:34.281012 [debug] [Thread-4 (]: Writing runtime sql for node "model.atmosync.stg_market_prices"
+[0m17:17:34.281012 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync.stg_commodities"
+[0m17:17:34.281012 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_market_prices"
+[0m17:17:34.287154 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.stg_containers"
+[0m17:17:34.287154 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.stg_commodities"
+[0m17:17:34.287154 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_locations"
+[0m17:17:34.287154 [debug] [Thread-4 (]: On model.atmosync.stg_market_prices: BEGIN
+[0m17:17:34.287154 [debug] [Thread-2 (]: On model.atmosync.stg_containers: BEGIN
+[0m17:17:34.287154 [debug] [Thread-1 (]: On model.atmosync.stg_commodities: BEGIN
+[0m17:17:34.287154 [debug] [Thread-3 (]: On model.atmosync.stg_locations: BEGIN
+[0m17:17:34.287154 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m17:17:34.287154 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m17:17:34.290361 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m17:17:34.290361 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.290361 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.291847 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.291847 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_locations"
+[0m17:17:34.291847 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.291847 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_market_prices"
+[0m17:17:34.291847 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.stg_containers"
+[0m17:17:34.291847 [debug] [Thread-3 (]: On model.atmosync.stg_locations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_locations"} */
+
+  
+  create view "atmosync"."analytics"."stg_locations__dbt_tmp" as (
+    select * from "atmosync"."raw"."raw_locations"
+  );
+
+[0m17:17:34.291847 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.stg_commodities"
+[0m17:17:34.291847 [debug] [Thread-4 (]: On model.atmosync.stg_market_prices: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_market_prices"} */
+
+  
+  create view "atmosync"."analytics"."stg_market_prices__dbt_tmp" as (
+    select cast(price_date as date) as price_date, market_id, commodity_id,
+       price_min_usd_kg, price_max_usd_kg, price_modal_usd_kg, data_origin
+from "atmosync"."raw"."raw_market_prices"
+  );
+
+[0m17:17:34.291847 [debug] [Thread-2 (]: On model.atmosync.stg_containers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_containers"} */
+
+  
+  create view "atmosync"."analytics"."stg_containers__dbt_tmp" as (
+    select * from "atmosync"."raw"."raw_containers"
+  );
+
+[0m17:17:34.291847 [debug] [Thread-1 (]: On model.atmosync.stg_commodities: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_commodities"} */
+
+  
+  create view "atmosync"."analytics"."stg_commodities__dbt_tmp" as (
+    select * from "atmosync"."raw"."raw_commodities"
+  );
+
+[0m17:17:34.291847 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.291847 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.291847 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.291847 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.291847 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_locations"
+[0m17:17:34.291847 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_market_prices"
+[0m17:17:34.291847 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.stg_containers"
+[0m17:17:34.291847 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.stg_commodities"
+[0m17:17:34.291847 [debug] [Thread-3 (]: On model.atmosync.stg_locations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_locations"} */
+alter view "atmosync"."analytics"."stg_locations__dbt_tmp" rename to "stg_locations"
+[0m17:17:34.291847 [debug] [Thread-4 (]: On model.atmosync.stg_market_prices: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_market_prices"} */
+alter view "atmosync"."analytics"."stg_market_prices__dbt_tmp" rename to "stg_market_prices"
+[0m17:17:34.291847 [debug] [Thread-2 (]: On model.atmosync.stg_containers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_containers"} */
+alter view "atmosync"."analytics"."stg_containers__dbt_tmp" rename to "stg_containers"
+[0m17:17:34.306341 [debug] [Thread-1 (]: On model.atmosync.stg_commodities: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_commodities"} */
+alter view "atmosync"."analytics"."stg_commodities__dbt_tmp" rename to "stg_commodities"
+[0m17:17:34.306341 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.306341 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.306341 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.306341 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.306341 [debug] [Thread-3 (]: On model.atmosync.stg_locations: COMMIT
+[0m17:17:34.306341 [debug] [Thread-4 (]: On model.atmosync.stg_market_prices: COMMIT
+[0m17:17:34.306341 [debug] [Thread-2 (]: On model.atmosync.stg_containers: COMMIT
+[0m17:17:34.319555 [debug] [Thread-1 (]: On model.atmosync.stg_commodities: COMMIT
+[0m17:17:34.319555 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_locations"
+[0m17:17:34.319555 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_market_prices"
+[0m17:17:34.319555 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.stg_containers"
+[0m17:17:34.321134 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.stg_commodities"
+[0m17:17:34.321134 [debug] [Thread-3 (]: On model.atmosync.stg_locations: COMMIT
+[0m17:17:34.322138 [debug] [Thread-4 (]: On model.atmosync.stg_market_prices: COMMIT
+[0m17:17:34.322138 [debug] [Thread-2 (]: On model.atmosync.stg_containers: COMMIT
+[0m17:17:34.322138 [debug] [Thread-1 (]: On model.atmosync.stg_commodities: COMMIT
+[0m17:17:34.324044 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.324044 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.324044 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_locations"
+[0m17:17:34.324044 [debug] [Thread-2 (]: SQL status: OK in 0.005 seconds
+[0m17:17:34.324044 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m17:17:34.324044 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_market_prices"
+[0m17:17:34.324044 [debug] [Thread-3 (]: On model.atmosync.stg_locations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_locations"} */
+
+      drop view if exists "atmosync"."analytics"."stg_locations__dbt_backup" cascade
+    
+[0m17:17:34.324044 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.stg_containers"
+[0m17:17:34.324044 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.stg_commodities"
+[0m17:17:34.324044 [debug] [Thread-4 (]: On model.atmosync.stg_market_prices: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_market_prices"} */
+
+      drop view if exists "atmosync"."analytics"."stg_market_prices__dbt_backup" cascade
+    
+[0m17:17:34.324044 [debug] [Thread-2 (]: On model.atmosync.stg_containers: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_containers"} */
+
+      drop view if exists "atmosync"."analytics"."stg_containers__dbt_backup" cascade
+    
+[0m17:17:34.324044 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.324044 [debug] [Thread-1 (]: On model.atmosync.stg_commodities: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_commodities"} */
+
+      drop view if exists "atmosync"."analytics"."stg_commodities__dbt_backup" cascade
+    
+[0m17:17:34.324044 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.324044 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.324044 [debug] [Thread-3 (]: On model.atmosync.stg_locations: Close
+[0m17:17:34.324044 [debug] [Thread-4 (]: On model.atmosync.stg_market_prices: Close
+[0m17:17:34.324044 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.337831 [debug] [Thread-2 (]: On model.atmosync.stg_containers: Close
+[0m17:17:34.340674 [debug] [Thread-1 (]: On model.atmosync.stg_commodities: Close
+[0m17:17:34.340674 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF603DA10>]}
+[0m17:17:34.340674 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF6229190>]}
+[0m17:17:34.340674 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF6105E50>]}
+[0m17:17:34.340674 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF78B4410>]}
+[0m17:17:34.340674 [info ] [Thread-3 (]: 3 of 52 OK created sql view model analytics.stg_locations ...................... [[32mOK[0m in 0.11s]
+[0m17:17:34.340674 [info ] [Thread-4 (]: 4 of 52 OK created sql view model analytics.stg_market_prices .................. [[32mOK[0m in 0.11s]
+[0m17:17:34.340674 [info ] [Thread-2 (]: 2 of 52 OK created sql view model analytics.stg_containers ..................... [[32mOK[0m in 0.11s]
+[0m17:17:34.340674 [info ] [Thread-1 (]: 1 of 52 OK created sql view model analytics.stg_commodities .................... [[32mOK[0m in 0.11s]
+[0m17:17:34.340674 [debug] [Thread-3 (]: Finished running node model.atmosync.stg_locations
+[0m17:17:34.340674 [debug] [Thread-4 (]: Finished running node model.atmosync.stg_market_prices
+[0m17:17:34.340674 [debug] [Thread-2 (]: Finished running node model.atmosync.stg_containers
+[0m17:17:34.340674 [debug] [Thread-1 (]: Finished running node model.atmosync.stg_commodities
+[0m17:17:34.340674 [debug] [Thread-3 (]: Began running node model.atmosync.stg_sensor_events
+[0m17:17:34.340674 [debug] [Thread-4 (]: Began running node model.atmosync.stg_shipments
+[0m17:17:34.340674 [debug] [Thread-2 (]: Began running node test.atmosync.not_null_stg_locations_location_id.3d237927d2
+[0m17:17:34.340674 [debug] [Thread-1 (]: Began running node test.atmosync.unique_stg_locations_location_id.2e2fc58ecc
+[0m17:17:34.340674 [info ] [Thread-3 (]: 5 of 52 START sql view model analytics.stg_sensor_events ....................... [RUN]
+[0m17:17:34.340674 [info ] [Thread-4 (]: 6 of 52 START sql view model analytics.stg_shipments ........................... [RUN]
+[0m17:17:34.340674 [info ] [Thread-2 (]: 7 of 52 START test not_null_stg_locations_location_id .......................... [RUN]
+[0m17:17:34.340674 [info ] [Thread-1 (]: 8 of 52 START test unique_stg_locations_location_id ............................ [RUN]
+[0m17:17:34.352097 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.atmosync.stg_locations, now model.atmosync.stg_sensor_events)
+[0m17:17:34.352097 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.atmosync.stg_market_prices, now model.atmosync.stg_shipments)
+[0m17:17:34.352097 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.atmosync.stg_containers, now test.atmosync.not_null_stg_locations_location_id.3d237927d2)
+[0m17:17:34.352097 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.atmosync.stg_commodities, now test.atmosync.unique_stg_locations_location_id.2e2fc58ecc)
+[0m17:17:34.352097 [debug] [Thread-3 (]: Began compiling node model.atmosync.stg_sensor_events
+[0m17:17:34.352097 [debug] [Thread-4 (]: Began compiling node model.atmosync.stg_shipments
+[0m17:17:34.353883 [debug] [Thread-2 (]: Began compiling node test.atmosync.not_null_stg_locations_location_id.3d237927d2
+[0m17:17:34.353883 [debug] [Thread-1 (]: Began compiling node test.atmosync.unique_stg_locations_location_id.2e2fc58ecc
+[0m17:17:34.353883 [debug] [Thread-3 (]: Writing injected SQL for node "model.atmosync.stg_sensor_events"
+[0m17:17:34.353883 [debug] [Thread-4 (]: Writing injected SQL for node "model.atmosync.stg_shipments"
+[0m17:17:34.353883 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.not_null_stg_locations_location_id.3d237927d2"
+[0m17:17:34.369827 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.unique_stg_locations_location_id.2e2fc58ecc"
+[0m17:17:34.369827 [debug] [Thread-3 (]: Began executing node model.atmosync.stg_sensor_events
+[0m17:17:34.369827 [debug] [Thread-4 (]: Began executing node model.atmosync.stg_shipments
+[0m17:17:34.369827 [debug] [Thread-3 (]: Writing runtime sql for node "model.atmosync.stg_sensor_events"
+[0m17:17:34.369827 [debug] [Thread-2 (]: Began executing node test.atmosync.not_null_stg_locations_location_id.3d237927d2
+[0m17:17:34.369827 [debug] [Thread-1 (]: Began executing node test.atmosync.unique_stg_locations_location_id.2e2fc58ecc
+[0m17:17:34.369827 [debug] [Thread-4 (]: Writing runtime sql for node "model.atmosync.stg_shipments"
+[0m17:17:34.383086 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_locations_location_id.3d237927d2"
+[0m17:17:34.383086 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_sensor_events"
+[0m17:17:34.383086 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_locations_location_id.3d237927d2: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_locations_location_id.3d237927d2"} */
+
+                    select table_name, constraint_type from duckdb_constraints()
+                    where lower(database_name) = lower('atmosync')
+                      and lower(schema_name) = lower('analytics_dbt_test__audit')
+                      and constraint_type in ('PRIMARY KEY', 'UNIQUE', 'FOREIGN KEY')
+                    
+[0m17:17:34.385604 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_shipments"
+[0m17:17:34.385604 [debug] [Thread-3 (]: On model.atmosync.stg_sensor_events: BEGIN
+[0m17:17:34.385604 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:34.385604 [debug] [Thread-4 (]: On model.atmosync.stg_shipments: BEGIN
+[0m17:17:34.385604 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:34.385604 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.385604 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.385604 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.385604 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.not_null_stg_locations_location_id.3d237927d2"
+[0m17:17:34.385604 [debug] [Thread-4 (]: SQL status: OK in 0.012 seconds
+[0m17:17:34.401374 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.unique_stg_locations_location_id.2e2fc58ecc"
+[0m17:17:34.401374 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_sensor_events"
+[0m17:17:34.402530 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_shipments"
+[0m17:17:34.402530 [debug] [Thread-3 (]: On model.atmosync.stg_sensor_events: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_sensor_events"} */
+
+  
+  create view "atmosync"."analytics"."stg_sensor_events__dbt_tmp" as (
+    
+-- Parses raw JSON payloads, validates ranges and removes duplicates.
+-- Mirrors ingestion/cleaning.py (minus optional imputation, which SQL never does).
+with src as (
+    select event_id, event_ts, payload from "atmosync"."raw"."raw_sensor_events"
+),
+parsed as (
+    select
+        event_id,
+        event_ts,
+        json_extract_string(payload, '$.container_id')   as container_id,
+        json_extract_string(payload, '$.sensor_id')      as sensor_id,
+        json_extract_string(payload, '$.shipment_id')    as shipment_id,
+        cast(replace(replace(json_extract_string(payload, '$.reading_ts'), 'T', ' '), 'Z', '') as timestamp)   as reading_ts,
+        nullif(nullif(cast(json_extract_string(payload, '$.temperature_c') as double), -999), -9999) as temperature_c,
+        nullif(nullif(cast(json_extract_string(payload, '$.humidity_pct') as double), -999), -9999)  as humidity_pct,
+        cast(json_extract_string(payload, '$.vibration_g') as double)     as vibration_g,
+        cast(json_extract_string(payload, '$.latitude') as double)        as latitude,
+        cast(json_extract_string(payload, '$.longitude') as double)       as longitude
+    from src
+),
+valid as (
+    select * from parsed
+    where reading_ts is not null
+      and container_id is not null and sensor_id is not null and shipment_id is not null
+      and temperature_c between -30 and 60
+      and humidity_pct  between 0 and 100
+      and (vibration_g is null or vibration_g between 0 and 10)
+),
+deduped as (
+    select *, row_number() over (
+        partition by container_id, sensor_id, reading_ts order by event_ts desc, event_id desc) as rn
+    from valid
+)
+select event_id, event_ts, container_id, sensor_id, shipment_id, reading_ts,
+       temperature_c, humidity_pct, vibration_g, latitude, longitude
+from deduped where rn = 1
+  );
+
+[0m17:17:34.403511 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_locations_location_id.3d237927d2"
+[0m17:17:34.403511 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_stg_locations_location_id.2e2fc58ecc"
+[0m17:17:34.404512 [debug] [Thread-4 (]: On model.atmosync.stg_shipments: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_shipments"} */
+
+  
+  create view "atmosync"."analytics"."stg_shipments__dbt_tmp" as (
+    select * from "atmosync"."raw"."raw_shipments"
+  );
+
+[0m17:17:34.405745 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_locations_location_id.3d237927d2: BEGIN
+[0m17:17:34.405745 [debug] [Thread-1 (]: On test.atmosync.unique_stg_locations_location_id.2e2fc58ecc: BEGIN
+[0m17:17:34.406755 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.406755 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.407755 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.407755 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.409756 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_sensor_events"
+[0m17:17:34.410755 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_shipments"
+[0m17:17:34.410755 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_locations_location_id.3d237927d2"
+[0m17:17:34.411754 [debug] [Thread-3 (]: On model.atmosync.stg_sensor_events: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_sensor_events"} */
+alter view "atmosync"."analytics"."stg_sensor_events__dbt_tmp" rename to "stg_sensor_events"
+[0m17:17:34.411754 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.411754 [debug] [Thread-4 (]: On model.atmosync.stg_shipments: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_shipments"} */
+alter view "atmosync"."analytics"."stg_shipments__dbt_tmp" rename to "stg_shipments"
+[0m17:17:34.412755 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_locations_location_id.3d237927d2: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_locations_location_id.3d237927d2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select location_id
+from "atmosync"."analytics"."stg_locations"
+where location_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.412755 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_stg_locations_location_id.2e2fc58ecc"
+[0m17:17:34.412755 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.413828 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.413828 [debug] [Thread-1 (]: On test.atmosync.unique_stg_locations_location_id.2e2fc58ecc: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_stg_locations_location_id.2e2fc58ecc"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    location_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."stg_locations"
+where location_id is not null
+group by location_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.414834 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.414834 [debug] [Thread-3 (]: On model.atmosync.stg_sensor_events: COMMIT
+[0m17:17:34.414834 [debug] [Thread-4 (]: On model.atmosync.stg_shipments: COMMIT
+[0m17:17:34.419841 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_locations_location_id.3d237927d2: ROLLBACK
+[0m17:17:34.419841 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.419841 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_sensor_events"
+[0m17:17:34.419841 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_shipments"
+[0m17:17:34.419841 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_locations_location_id.3d237927d2: Close
+[0m17:17:34.419841 [debug] [Thread-1 (]: On test.atmosync.unique_stg_locations_location_id.2e2fc58ecc: ROLLBACK
+[0m17:17:34.419841 [debug] [Thread-3 (]: On model.atmosync.stg_sensor_events: COMMIT
+[0m17:17:34.419841 [debug] [Thread-4 (]: On model.atmosync.stg_shipments: COMMIT
+[0m17:17:34.419841 [info ] [Thread-2 (]: 7 of 52 PASS not_null_stg_locations_location_id ................................ [[32mPASS[0m in 0.07s]
+[0m17:17:34.419841 [debug] [Thread-1 (]: On test.atmosync.unique_stg_locations_location_id.2e2fc58ecc: Close
+[0m17:17:34.426666 [debug] [Thread-2 (]: Finished running node test.atmosync.not_null_stg_locations_location_id.3d237927d2
+[0m17:17:34.426666 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.426666 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.426666 [info ] [Thread-1 (]: 8 of 52 PASS unique_stg_locations_location_id .................................. [[32mPASS[0m in 0.07s]
+[0m17:17:34.426666 [debug] [Thread-2 (]: Began running node test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80
+[0m17:17:34.430618 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.stg_sensor_events"
+[0m17:17:34.430618 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.stg_shipments"
+[0m17:17:34.430618 [debug] [Thread-1 (]: Finished running node test.atmosync.unique_stg_locations_location_id.2e2fc58ecc
+[0m17:17:34.430618 [info ] [Thread-2 (]: 9 of 52 START test not_null_stg_market_prices_price_modal_usd_kg ............... [RUN]
+[0m17:17:34.430618 [debug] [Thread-3 (]: On model.atmosync.stg_sensor_events: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_sensor_events"} */
+
+      drop view if exists "atmosync"."analytics"."stg_sensor_events__dbt_backup" cascade
+    
+[0m17:17:34.430618 [debug] [Thread-4 (]: On model.atmosync.stg_shipments: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.stg_shipments"} */
+
+      drop view if exists "atmosync"."analytics"."stg_shipments__dbt_backup" cascade
+    
+[0m17:17:34.430618 [debug] [Thread-1 (]: Began running node test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f
+[0m17:17:34.430618 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_locations_location_id.3d237927d2, now test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80)
+[0m17:17:34.430618 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.430618 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.430618 [info ] [Thread-1 (]: 10 of 52 START test relationships_stg_market_prices_market_id__location_id__ref_stg_locations_  [RUN]
+[0m17:17:34.430618 [debug] [Thread-2 (]: Began compiling node test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80
+[0m17:17:34.430618 [debug] [Thread-3 (]: On model.atmosync.stg_sensor_events: Close
+[0m17:17:34.430618 [debug] [Thread-4 (]: On model.atmosync.stg_shipments: Close
+[0m17:17:34.430618 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_stg_locations_location_id.2e2fc58ecc, now test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f)
+[0m17:17:34.446693 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80"
+[0m17:17:34.446693 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF78A4210>]}
+[0m17:17:34.446693 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF77C0110>]}
+[0m17:17:34.446693 [debug] [Thread-1 (]: Began compiling node test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f
+[0m17:17:34.446693 [info ] [Thread-3 (]: 5 of 52 OK created sql view model analytics.stg_sensor_events .................. [[32mOK[0m in 0.11s]
+[0m17:17:34.446693 [debug] [Thread-2 (]: Began executing node test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80
+[0m17:17:34.446693 [info ] [Thread-4 (]: 6 of 52 OK created sql view model analytics.stg_shipments ...................... [[32mOK[0m in 0.09s]
+[0m17:17:34.446693 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f"
+[0m17:17:34.446693 [debug] [Thread-3 (]: Finished running node model.atmosync.stg_sensor_events
+[0m17:17:34.446693 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80"
+[0m17:17:34.462460 [debug] [Thread-4 (]: Finished running node model.atmosync.stg_shipments
+[0m17:17:34.462460 [debug] [Thread-3 (]: Began running node test.atmosync.not_null_stg_containers_container_id.cf60634c2c
+[0m17:17:34.462460 [debug] [Thread-1 (]: Began executing node test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f
+[0m17:17:34.462460 [debug] [Thread-4 (]: Began running node test.atmosync.unique_stg_containers_container_id.dd31e7c094
+[0m17:17:34.462460 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80"
+[0m17:17:34.462460 [info ] [Thread-3 (]: 11 of 52 START test not_null_stg_containers_container_id ....................... [RUN]
+[0m17:17:34.462460 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f"
+[0m17:17:34.462460 [info ] [Thread-4 (]: 12 of 52 START test unique_stg_containers_container_id ......................... [RUN]
+[0m17:17:34.462460 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80: BEGIN
+[0m17:17:34.462460 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.atmosync.stg_sensor_events, now test.atmosync.not_null_stg_containers_container_id.cf60634c2c)
+[0m17:17:34.462460 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.atmosync.stg_shipments, now test.atmosync.unique_stg_containers_container_id.dd31e7c094)
+[0m17:17:34.462460 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f"
+[0m17:17:34.462460 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:34.462460 [debug] [Thread-3 (]: Began compiling node test.atmosync.not_null_stg_containers_container_id.cf60634c2c
+[0m17:17:34.462460 [debug] [Thread-4 (]: Began compiling node test.atmosync.unique_stg_containers_container_id.dd31e7c094
+[0m17:17:34.462460 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f: BEGIN
+[0m17:17:34.478120 [debug] [Thread-2 (]: SQL status: OK in 0.007 seconds
+[0m17:17:34.462460 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.not_null_stg_containers_container_id.cf60634c2c"
+[0m17:17:34.478120 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.unique_stg_containers_container_id.dd31e7c094"
+[0m17:17:34.478120 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.478120 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80"
+[0m17:17:34.478120 [debug] [Thread-3 (]: Began executing node test.atmosync.not_null_stg_containers_container_id.cf60634c2c
+[0m17:17:34.478120 [debug] [Thread-4 (]: Began executing node test.atmosync.unique_stg_containers_container_id.dd31e7c094
+[0m17:17:34.478120 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select price_modal_usd_kg
+from "atmosync"."analytics"."stg_market_prices"
+where price_modal_usd_kg is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.478120 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.478120 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.not_null_stg_containers_container_id.cf60634c2c"
+[0m17:17:34.478120 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.unique_stg_containers_container_id.dd31e7c094"
+[0m17:17:34.478120 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f"
+[0m17:17:34.478120 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.478120 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select market_id as from_field
+    from "atmosync"."analytics"."stg_market_prices"
+    where market_id is not null
+),
+
+parent as (
+    select location_id as to_field
+    from "atmosync"."analytics"."stg_locations"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.478120 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_containers_container_id.cf60634c2c"
+[0m17:17:34.478120 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_stg_containers_container_id.dd31e7c094"
+[0m17:17:34.478120 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80: ROLLBACK
+[0m17:17:34.478120 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_containers_container_id.cf60634c2c: BEGIN
+[0m17:17:34.494072 [debug] [Thread-4 (]: On test.atmosync.unique_stg_containers_container_id.dd31e7c094: BEGIN
+[0m17:17:34.494072 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80: Close
+[0m17:17:34.494072 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:34.494072 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.494072 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.494072 [info ] [Thread-2 (]: 9 of 52 PASS not_null_stg_market_prices_price_modal_usd_kg ..................... [[32mPASS[0m in 0.06s]
+[0m17:17:34.494072 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.494072 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f: ROLLBACK
+[0m17:17:34.494072 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.494072 [debug] [Thread-2 (]: Finished running node test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80
+[0m17:17:34.494072 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_containers_container_id.cf60634c2c"
+[0m17:17:34.494072 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f: Close
+[0m17:17:34.494072 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_stg_containers_container_id.dd31e7c094"
+[0m17:17:34.500944 [debug] [Thread-2 (]: Began running node test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385
+[0m17:17:34.500944 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_containers_container_id.cf60634c2c: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_containers_container_id.cf60634c2c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select container_id
+from "atmosync"."analytics"."stg_containers"
+where container_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.500944 [info ] [Thread-1 (]: 10 of 52 PASS relationships_stg_market_prices_market_id__location_id__ref_stg_locations_  [[32mPASS[0m in 0.07s]
+[0m17:17:34.500944 [debug] [Thread-4 (]: On test.atmosync.unique_stg_containers_container_id.dd31e7c094: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_stg_containers_container_id.dd31e7c094"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    container_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."stg_containers"
+where container_id is not null
+group by container_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.500944 [info ] [Thread-2 (]: 13 of 52 START test not_null_stg_commodities_commodity_id ...................... [RUN]
+[0m17:17:34.500944 [debug] [Thread-1 (]: Finished running node test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f
+[0m17:17:34.500944 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.500944 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_market_prices_price_modal_usd_kg.bafb9cba80, now test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385)
+[0m17:17:34.500944 [debug] [Thread-1 (]: Began running node test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa
+[0m17:17:34.500944 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_containers_container_id.cf60634c2c: ROLLBACK
+[0m17:17:34.500944 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.500944 [debug] [Thread-2 (]: Began compiling node test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385
+[0m17:17:34.500944 [info ] [Thread-1 (]: 14 of 52 START test unique_stg_commodities_commodity_id ........................ [RUN]
+[0m17:17:34.500944 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_containers_container_id.cf60634c2c: Close
+[0m17:17:34.500944 [debug] [Thread-4 (]: On test.atmosync.unique_stg_containers_container_id.dd31e7c094: ROLLBACK
+[0m17:17:34.514326 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385"
+[0m17:17:34.515800 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.relationships_stg_market_prices_market_id__location_id__ref_stg_locations_.0888a96c6f, now test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa)
+[0m17:17:34.515800 [info ] [Thread-3 (]: 11 of 52 PASS not_null_stg_containers_container_id ............................. [[32mPASS[0m in 0.05s]
+[0m17:17:34.517256 [debug] [Thread-4 (]: On test.atmosync.unique_stg_containers_container_id.dd31e7c094: Close
+[0m17:17:34.517256 [debug] [Thread-1 (]: Began compiling node test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa
+[0m17:17:34.518263 [debug] [Thread-3 (]: Finished running node test.atmosync.not_null_stg_containers_container_id.cf60634c2c
+[0m17:17:34.518263 [debug] [Thread-2 (]: Began executing node test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385
+[0m17:17:34.519270 [info ] [Thread-4 (]: 12 of 52 PASS unique_stg_containers_container_id ............................... [[32mPASS[0m in 0.06s]
+[0m17:17:34.524262 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa"
+[0m17:17:34.524262 [debug] [Thread-3 (]: Began running node test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5
+[0m17:17:34.524262 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385"
+[0m17:17:34.524262 [debug] [Thread-4 (]: Finished running node test.atmosync.unique_stg_containers_container_id.dd31e7c094
+[0m17:17:34.524262 [info ] [Thread-3 (]: 15 of 52 START test not_null_stg_sensor_events_container_id .................... [RUN]
+[0m17:17:34.524262 [debug] [Thread-1 (]: Began executing node test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa
+[0m17:17:34.524262 [debug] [Thread-4 (]: Began running node test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d
+[0m17:17:34.524262 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385"
+[0m17:17:34.524262 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_containers_container_id.cf60634c2c, now test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5)
+[0m17:17:34.524262 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa"
+[0m17:17:34.524262 [info ] [Thread-4 (]: 16 of 52 START test not_null_stg_sensor_events_event_id ........................ [RUN]
+[0m17:17:34.524262 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385: BEGIN
+[0m17:17:34.524262 [debug] [Thread-3 (]: Began compiling node test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5
+[0m17:17:34.534465 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_stg_containers_container_id.dd31e7c094, now test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d)
+[0m17:17:34.534465 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:34.534465 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa"
+[0m17:17:34.540121 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5"
+[0m17:17:34.540121 [debug] [Thread-4 (]: Began compiling node test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d
+[0m17:17:34.540121 [debug] [Thread-1 (]: On test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa: BEGIN
+[0m17:17:34.540121 [debug] [Thread-2 (]: SQL status: OK in 0.007 seconds
+[0m17:17:34.540121 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d"
+[0m17:17:34.540121 [debug] [Thread-3 (]: Began executing node test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5
+[0m17:17:34.540121 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.540121 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385"
+[0m17:17:34.540121 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5"
+[0m17:17:34.540121 [debug] [Thread-4 (]: Began executing node test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d
+[0m17:17:34.540121 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select commodity_id
+from "atmosync"."analytics"."stg_commodities"
+where commodity_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.540121 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.540121 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d"
+[0m17:17:34.540121 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5"
+[0m17:17:34.540121 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa"
+[0m17:17:34.540121 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5: BEGIN
+[0m17:17:34.540121 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.540121 [debug] [Thread-1 (]: On test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    commodity_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."stg_commodities"
+where commodity_id is not null
+group by commodity_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.540121 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d"
+[0m17:17:34.555820 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:34.555820 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385: ROLLBACK
+[0m17:17:34.555820 [debug] [Thread-4 (]: On test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d: BEGIN
+[0m17:17:34.555820 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.555820 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.555820 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.555820 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385: Close
+[0m17:17:34.555820 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5"
+[0m17:17:34.555820 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.555820 [debug] [Thread-1 (]: On test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa: ROLLBACK
+[0m17:17:34.555820 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select container_id
+from "atmosync"."analytics"."stg_sensor_events"
+where container_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.555820 [info ] [Thread-2 (]: 13 of 52 PASS not_null_stg_commodities_commodity_id ............................ [[32mPASS[0m in 0.05s]
+[0m17:17:34.555820 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d"
+[0m17:17:34.555820 [debug] [Thread-1 (]: On test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa: Close
+[0m17:17:34.555820 [debug] [Thread-2 (]: Finished running node test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385
+[0m17:17:34.555820 [debug] [Thread-4 (]: On test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select event_id
+from "atmosync"."analytics"."stg_sensor_events"
+where event_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.555820 [info ] [Thread-1 (]: 14 of 52 PASS unique_stg_commodities_commodity_id .............................. [[32mPASS[0m in 0.04s]
+[0m17:17:34.555820 [debug] [Thread-2 (]: Began running node test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8
+[0m17:17:34.555820 [debug] [Thread-1 (]: Finished running node test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa
+[0m17:17:34.555820 [debug] [Thread-3 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.555820 [info ] [Thread-2 (]: 17 of 52 START test not_null_stg_sensor_events_humidity_pct .................... [RUN]
+[0m17:17:34.555820 [debug] [Thread-1 (]: Began running node test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7
+[0m17:17:34.555820 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.555820 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5: ROLLBACK
+[0m17:17:34.571747 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_commodities_commodity_id.7b377e4385, now test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8)
+[0m17:17:34.571747 [info ] [Thread-1 (]: 18 of 52 START test not_null_stg_sensor_events_reading_ts ...................... [RUN]
+[0m17:17:34.571747 [debug] [Thread-4 (]: On test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d: ROLLBACK
+[0m17:17:34.571747 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5: Close
+[0m17:17:34.571747 [debug] [Thread-2 (]: Began compiling node test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8
+[0m17:17:34.571747 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_stg_commodities_commodity_id.971c5f00fa, now test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7)
+[0m17:17:34.571747 [debug] [Thread-4 (]: On test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d: Close
+[0m17:17:34.571747 [info ] [Thread-3 (]: 15 of 52 PASS not_null_stg_sensor_events_container_id .......................... [[32mPASS[0m in 0.05s]
+[0m17:17:34.576671 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8"
+[0m17:17:34.576671 [debug] [Thread-1 (]: Began compiling node test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7
+[0m17:17:34.576671 [debug] [Thread-3 (]: Finished running node test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5
+[0m17:17:34.576671 [info ] [Thread-4 (]: 16 of 52 PASS not_null_stg_sensor_events_event_id .............................. [[32mPASS[0m in 0.05s]
+[0m17:17:34.576671 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7"
+[0m17:17:34.587789 [debug] [Thread-2 (]: Began executing node test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8
+[0m17:17:34.587789 [debug] [Thread-3 (]: Began running node test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b
+[0m17:17:34.587789 [debug] [Thread-4 (]: Finished running node test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d
+[0m17:17:34.587789 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8"
+[0m17:17:34.587789 [debug] [Thread-1 (]: Began executing node test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7
+[0m17:17:34.587789 [info ] [Thread-3 (]: 19 of 52 START test not_null_stg_sensor_events_temperature_c ................... [RUN]
+[0m17:17:34.587789 [debug] [Thread-4 (]: Began running node test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981
+[0m17:17:34.587789 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7"
+[0m17:17:34.587789 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8"
+[0m17:17:34.587789 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_sensor_events_container_id.5e394c46c5, now test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b)
+[0m17:17:34.587789 [info ] [Thread-4 (]: 20 of 52 START test relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_  [RUN]
+[0m17:17:34.587789 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8: BEGIN
+[0m17:17:34.587789 [debug] [Thread-3 (]: Began compiling node test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b
+[0m17:17:34.587789 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7"
+[0m17:17:34.587789 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_sensor_events_event_id.b4b4d3560d, now test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981)
+[0m17:17:34.587789 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:34.603580 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b"
+[0m17:17:34.603977 [debug] [Thread-1 (]: On test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7: BEGIN
+[0m17:17:34.604975 [debug] [Thread-4 (]: Began compiling node test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981
+[0m17:17:34.605974 [debug] [Thread-2 (]: SQL status: OK in 0.008 seconds
+[0m17:17:34.605974 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.613264 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981"
+[0m17:17:34.613264 [debug] [Thread-3 (]: Began executing node test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b
+[0m17:17:34.614268 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8"
+[0m17:17:34.615264 [debug] [Thread-1 (]: SQL status: OK in 0.009 seconds
+[0m17:17:34.617265 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b"
+[0m17:17:34.617265 [debug] [Thread-4 (]: Began executing node test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981
+[0m17:17:34.617265 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select humidity_pct
+from "atmosync"."analytics"."stg_sensor_events"
+where humidity_pct is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.618267 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7"
+[0m17:17:34.620266 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981"
+[0m17:17:34.620266 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b"
+[0m17:17:34.621265 [debug] [Thread-1 (]: On test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select reading_ts
+from "atmosync"."analytics"."stg_sensor_events"
+where reading_ts is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.622266 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b: BEGIN
+[0m17:17:34.622266 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981"
+[0m17:17:34.622266 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:34.623678 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981: BEGIN
+[0m17:17:34.623678 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.623678 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.625629 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b"
+[0m17:17:34.626648 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select temperature_c
+from "atmosync"."analytics"."stg_sensor_events"
+where temperature_c is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.626648 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.626648 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.627648 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981"
+[0m17:17:34.629648 [debug] [Thread-1 (]: On test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7: ROLLBACK
+[0m17:17:34.629648 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select container_id as from_field
+    from "atmosync"."analytics"."stg_sensor_events"
+    where container_id is not null
+),
+
+parent as (
+    select container_id as to_field
+    from "atmosync"."analytics"."stg_containers"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.631131 [debug] [Thread-1 (]: On test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7: Close
+[0m17:17:34.632155 [info ] [Thread-1 (]: 18 of 52 PASS not_null_stg_sensor_events_reading_ts ............................ [[32mPASS[0m in 0.06s]
+[0m17:17:34.633514 [debug] [Thread-1 (]: Finished running node test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7
+[0m17:17:34.635341 [debug] [Thread-1 (]: Began running node test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690
+[0m17:17:34.635341 [info ] [Thread-1 (]: 21 of 52 START test unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_  [RUN]
+[0m17:17:34.635341 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_sensor_events_reading_ts.f8358341f7, now test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690)
+[0m17:17:34.637216 [debug] [Thread-2 (]: SQL status: OK in 0.017 seconds
+[0m17:17:34.637216 [debug] [Thread-1 (]: Began compiling node test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690
+[0m17:17:34.639850 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8: ROLLBACK
+[0m17:17:34.639850 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690"
+[0m17:17:34.639850 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8: Close
+[0m17:17:34.639850 [info ] [Thread-2 (]: 17 of 52 PASS not_null_stg_sensor_events_humidity_pct .......................... [[32mPASS[0m in 0.07s]
+[0m17:17:34.650485 [debug] [Thread-1 (]: Began executing node test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690
+[0m17:17:34.650993 [debug] [Thread-2 (]: Finished running node test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8
+[0m17:17:34.650993 [debug] [Thread-3 (]: SQL status: OK in 0.024 seconds
+[0m17:17:34.650993 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690"
+[0m17:17:34.650993 [debug] [Thread-2 (]: Began running node test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e
+[0m17:17:34.655692 [info ] [Thread-2 (]: 22 of 52 START test not_null_stg_shipments_container_id ........................ [RUN]
+[0m17:17:34.655692 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690"
+[0m17:17:34.655692 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b: ROLLBACK
+[0m17:17:34.655692 [debug] [Thread-4 (]: SQL status: OK in 0.027 seconds
+[0m17:17:34.655692 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_sensor_events_humidity_pct.d18f1d8ab8, now test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e)
+[0m17:17:34.655692 [debug] [Thread-1 (]: On test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690: BEGIN
+[0m17:17:34.655692 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b: Close
+[0m17:17:34.655692 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981: ROLLBACK
+[0m17:17:34.655692 [debug] [Thread-2 (]: Began compiling node test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e
+[0m17:17:34.655692 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.655692 [info ] [Thread-3 (]: 19 of 52 PASS not_null_stg_sensor_events_temperature_c ......................... [[32mPASS[0m in 0.07s]
+[0m17:17:34.666516 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e"
+[0m17:17:34.666516 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981: Close
+[0m17:17:34.666516 [debug] [Thread-1 (]: SQL status: OK in 0.007 seconds
+[0m17:17:34.666516 [debug] [Thread-3 (]: Finished running node test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b
+[0m17:17:34.666516 [info ] [Thread-4 (]: 20 of 52 PASS relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_  [[32mPASS[0m in 0.08s]
+[0m17:17:34.666516 [debug] [Thread-2 (]: Began executing node test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e
+[0m17:17:34.666516 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690"
+[0m17:17:34.666516 [debug] [Thread-3 (]: Began running node test.atmosync.not_null_stg_shipments_shipment_id.13d2043380
+[0m17:17:34.666516 [debug] [Thread-4 (]: Finished running node test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981
+[0m17:17:34.666516 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e"
+[0m17:17:34.673124 [debug] [Thread-1 (]: On test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    container_id || '|' || sensor_id || '|' || cast(reading_ts as varchar) as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."stg_sensor_events"
+where container_id || '|' || sensor_id || '|' || cast(reading_ts as varchar) is not null
+group by container_id || '|' || sensor_id || '|' || cast(reading_ts as varchar)
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.673124 [info ] [Thread-3 (]: 23 of 52 START test not_null_stg_shipments_shipment_id ......................... [RUN]
+[0m17:17:34.673124 [debug] [Thread-4 (]: Began running node test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22
+[0m17:17:34.675131 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e"
+[0m17:17:34.675131 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_sensor_events_temperature_c.4bb8c8f61b, now test.atmosync.not_null_stg_shipments_shipment_id.13d2043380)
+[0m17:17:34.676440 [info ] [Thread-4 (]: 24 of 52 START test relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_  [RUN]
+[0m17:17:34.676440 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e: BEGIN
+[0m17:17:34.676440 [debug] [Thread-3 (]: Began compiling node test.atmosync.not_null_stg_shipments_shipment_id.13d2043380
+[0m17:17:34.676440 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.atmosync.relationships_stg_sensor_events_container_id__container_id__ref_stg_containers_.5f1a5bf981, now test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22)
+[0m17:17:34.676440 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:34.684309 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.not_null_stg_shipments_shipment_id.13d2043380"
+[0m17:17:34.684309 [debug] [Thread-4 (]: Began compiling node test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22
+[0m17:17:34.698313 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22"
+[0m17:17:34.698313 [debug] [Thread-1 (]: SQL status: OK in 0.026 seconds
+[0m17:17:34.698313 [debug] [Thread-2 (]: SQL status: OK in 0.023 seconds
+[0m17:17:34.698313 [debug] [Thread-3 (]: Began executing node test.atmosync.not_null_stg_shipments_shipment_id.13d2043380
+[0m17:17:34.698313 [debug] [Thread-4 (]: Began executing node test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22
+[0m17:17:34.698313 [debug] [Thread-1 (]: On test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690: ROLLBACK
+[0m17:17:34.698313 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e"
+[0m17:17:34.698313 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.not_null_stg_shipments_shipment_id.13d2043380"
+[0m17:17:34.698313 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22"
+[0m17:17:34.698313 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select container_id
+from "atmosync"."analytics"."stg_shipments"
+where container_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.698313 [debug] [Thread-1 (]: On test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690: Close
+[0m17:17:34.698313 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_shipments_shipment_id.13d2043380"
+[0m17:17:34.698313 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22"
+[0m17:17:34.698313 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.698313 [info ] [Thread-1 (]: 21 of 52 PASS unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_  [[32mPASS[0m in 0.06s]
+[0m17:17:34.698313 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_shipments_shipment_id.13d2043380: BEGIN
+[0m17:17:34.714298 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22: BEGIN
+[0m17:17:34.714962 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e: ROLLBACK
+[0m17:17:34.714962 [debug] [Thread-1 (]: Finished running node test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690
+[0m17:17:34.714962 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:34.714962 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.714962 [debug] [Thread-1 (]: Began running node test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1
+[0m17:17:34.714962 [debug] [Thread-2 (]: On test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e: Close
+[0m17:17:34.714962 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.714962 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.714962 [info ] [Thread-1 (]: 25 of 52 START test relationships_stg_shipments_container_id__container_id__ref_stg_containers_  [RUN]
+[0m17:17:34.714962 [info ] [Thread-2 (]: 22 of 52 PASS not_null_stg_shipments_container_id .............................. [[32mPASS[0m in 0.06s]
+[0m17:17:34.714962 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_stg_shipments_shipment_id.13d2043380"
+[0m17:17:34.714962 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22"
+[0m17:17:34.714962 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_stg_sensor_events_container_id_sensor_id_cast_reading_ts_as_varchar_.e689472690, now test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1)
+[0m17:17:34.714962 [debug] [Thread-2 (]: Finished running node test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e
+[0m17:17:34.714962 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_shipments_shipment_id.13d2043380: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_stg_shipments_shipment_id.13d2043380"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select shipment_id
+from "atmosync"."analytics"."stg_shipments"
+where shipment_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.714962 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select commodity_id as from_field
+    from "atmosync"."analytics"."stg_shipments"
+    where commodity_id is not null
+),
+
+parent as (
+    select commodity_id as to_field
+    from "atmosync"."analytics"."stg_commodities"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.714962 [debug] [Thread-1 (]: Began compiling node test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1
+[0m17:17:34.714962 [debug] [Thread-2 (]: Began running node test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047
+[0m17:17:34.735071 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1"
+[0m17:17:34.735071 [debug] [Thread-4 (]: SQL status: OK in 0.012 seconds
+[0m17:17:34.736071 [debug] [Thread-3 (]: SQL status: OK in 0.012 seconds
+[0m17:17:34.736071 [info ] [Thread-2 (]: 26 of 52 START test relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_  [RUN]
+[0m17:17:34.737071 [debug] [Thread-1 (]: Began executing node test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1
+[0m17:17:34.738070 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22: ROLLBACK
+[0m17:17:34.740070 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_shipments_shipment_id.13d2043380: ROLLBACK
+[0m17:17:34.740070 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_shipments_container_id.e5b40b9b8e, now test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047)
+[0m17:17:34.742070 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1"
+[0m17:17:34.742070 [debug] [Thread-4 (]: On test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22: Close
+[0m17:17:34.743071 [debug] [Thread-2 (]: Began compiling node test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047
+[0m17:17:34.743071 [debug] [Thread-3 (]: On test.atmosync.not_null_stg_shipments_shipment_id.13d2043380: Close
+[0m17:17:34.743071 [info ] [Thread-4 (]: 24 of 52 PASS relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_  [[32mPASS[0m in 0.07s]
+[0m17:17:34.745118 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047"
+[0m17:17:34.745118 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1"
+[0m17:17:34.745118 [info ] [Thread-3 (]: 23 of 52 PASS not_null_stg_shipments_shipment_id ............................... [[32mPASS[0m in 0.07s]
+[0m17:17:34.745118 [debug] [Thread-4 (]: Finished running node test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22
+[0m17:17:34.745118 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1: BEGIN
+[0m17:17:34.745118 [debug] [Thread-3 (]: Finished running node test.atmosync.not_null_stg_shipments_shipment_id.13d2043380
+[0m17:17:34.745118 [debug] [Thread-2 (]: Began executing node test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047
+[0m17:17:34.745118 [debug] [Thread-4 (]: Began running node test.atmosync.unique_stg_shipments_container_id.9b94bc1edc
+[0m17:17:34.745118 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.745118 [debug] [Thread-3 (]: Began running node test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c
+[0m17:17:34.745118 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047"
+[0m17:17:34.745118 [info ] [Thread-4 (]: 27 of 52 START test unique_stg_shipments_container_id .......................... [RUN]
+[0m17:17:34.758746 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.758746 [info ] [Thread-3 (]: 28 of 52 START test unique_stg_shipments_shipment_id ........................... [RUN]
+[0m17:17:34.758746 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.atmosync.relationships_stg_shipments_commodity_id__commodity_id__ref_stg_commodities_.8d7c3b6c22, now test.atmosync.unique_stg_shipments_container_id.9b94bc1edc)
+[0m17:17:34.758746 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047"
+[0m17:17:34.758746 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1"
+[0m17:17:34.758746 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_stg_shipments_shipment_id.13d2043380, now test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c)
+[0m17:17:34.758746 [debug] [Thread-4 (]: Began compiling node test.atmosync.unique_stg_shipments_container_id.9b94bc1edc
+[0m17:17:34.758746 [debug] [Thread-2 (]: On test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047: BEGIN
+[0m17:17:34.758746 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select container_id as from_field
+    from "atmosync"."analytics"."stg_shipments"
+    where container_id is not null
+),
+
+parent as (
+    select container_id as to_field
+    from "atmosync"."analytics"."stg_containers"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.758746 [debug] [Thread-3 (]: Began compiling node test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c
+[0m17:17:34.763845 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.unique_stg_shipments_container_id.9b94bc1edc"
+[0m17:17:34.763845 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:34.763845 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c"
+[0m17:17:34.763845 [debug] [Thread-1 (]: SQL status: OK in 0.005 seconds
+[0m17:17:34.774509 [debug] [Thread-2 (]: SQL status: OK in 0.007 seconds
+[0m17:17:34.775643 [debug] [Thread-4 (]: Began executing node test.atmosync.unique_stg_shipments_container_id.9b94bc1edc
+[0m17:17:34.775643 [debug] [Thread-3 (]: Began executing node test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c
+[0m17:17:34.775643 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1: ROLLBACK
+[0m17:17:34.775643 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047"
+[0m17:17:34.775643 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.unique_stg_shipments_container_id.9b94bc1edc"
+[0m17:17:34.775643 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c"
+[0m17:17:34.775643 [debug] [Thread-1 (]: On test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1: Close
+[0m17:17:34.775643 [debug] [Thread-2 (]: On test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select planned_destination_id as from_field
+    from "atmosync"."analytics"."stg_shipments"
+    where planned_destination_id is not null
+),
+
+parent as (
+    select location_id as to_field
+    from "atmosync"."analytics"."stg_locations"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.775643 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_stg_shipments_container_id.9b94bc1edc"
+[0m17:17:34.783110 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c"
+[0m17:17:34.775643 [info ] [Thread-1 (]: 25 of 52 PASS relationships_stg_shipments_container_id__container_id__ref_stg_containers_  [[32mPASS[0m in 0.06s]
+[0m17:17:34.783110 [debug] [Thread-4 (]: On test.atmosync.unique_stg_shipments_container_id.9b94bc1edc: BEGIN
+[0m17:17:34.783110 [debug] [Thread-3 (]: On test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c: BEGIN
+[0m17:17:34.783110 [debug] [Thread-1 (]: Finished running node test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1
+[0m17:17:34.783110 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.783110 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.783110 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:34.783110 [debug] [Thread-1 (]: Began running node model.atmosync.int_market_latest
+[0m17:17:34.783110 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.783110 [debug] [Thread-2 (]: On test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047: ROLLBACK
+[0m17:17:34.783110 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.783110 [info ] [Thread-1 (]: 29 of 52 START sql view model analytics.int_market_latest ...................... [RUN]
+[0m17:17:34.783110 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_stg_shipments_container_id.9b94bc1edc"
+[0m17:17:34.783110 [debug] [Thread-2 (]: On test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047: Close
+[0m17:17:34.783110 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c"
+[0m17:17:34.790629 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.relationships_stg_shipments_container_id__container_id__ref_stg_containers_.753657a6b1, now model.atmosync.int_market_latest)
+[0m17:17:34.790629 [debug] [Thread-4 (]: On test.atmosync.unique_stg_shipments_container_id.9b94bc1edc: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_stg_shipments_container_id.9b94bc1edc"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    container_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."stg_shipments"
+where container_id is not null
+group by container_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.790629 [info ] [Thread-2 (]: 26 of 52 PASS relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_  [[32mPASS[0m in 0.05s]
+[0m17:17:34.790629 [debug] [Thread-3 (]: On test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    shipment_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."stg_shipments"
+where shipment_id is not null
+group by shipment_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:34.790629 [debug] [Thread-1 (]: Began compiling node model.atmosync.int_market_latest
+[0m17:17:34.793020 [debug] [Thread-2 (]: Finished running node test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047
+[0m17:17:34.794943 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync.int_market_latest"
+[0m17:17:34.794943 [debug] [Thread-4 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.794943 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.794943 [debug] [Thread-2 (]: Began running node model.atmosync.mart_market_comparison
+[0m17:17:34.794943 [debug] [Thread-4 (]: On test.atmosync.unique_stg_shipments_container_id.9b94bc1edc: ROLLBACK
+[0m17:17:34.794943 [debug] [Thread-1 (]: Began executing node model.atmosync.int_market_latest
+[0m17:17:34.800126 [debug] [Thread-3 (]: On test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c: ROLLBACK
+[0m17:17:34.800126 [info ] [Thread-2 (]: 30 of 52 START sql table model analytics.mart_market_comparison ................ [RUN]
+[0m17:17:34.802285 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync.int_market_latest"
+[0m17:17:34.802285 [debug] [Thread-4 (]: On test.atmosync.unique_stg_shipments_container_id.9b94bc1edc: Close
+[0m17:17:34.802285 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.relationships_stg_shipments_planned_destination_id__location_id__ref_stg_locations_.6ec6769047, now model.atmosync.mart_market_comparison)
+[0m17:17:34.802285 [debug] [Thread-3 (]: On test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c: Close
+[0m17:17:34.802285 [info ] [Thread-4 (]: 27 of 52 PASS unique_stg_shipments_container_id ................................ [[32mPASS[0m in 0.04s]
+[0m17:17:34.806338 [debug] [Thread-2 (]: Began compiling node model.atmosync.mart_market_comparison
+[0m17:17:34.806338 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.int_market_latest"
+[0m17:17:34.806846 [info ] [Thread-3 (]: 28 of 52 PASS unique_stg_shipments_shipment_id ................................. [[32mPASS[0m in 0.05s]
+[0m17:17:34.806846 [debug] [Thread-4 (]: Finished running node test.atmosync.unique_stg_shipments_container_id.9b94bc1edc
+[0m17:17:34.806846 [debug] [Thread-2 (]: Writing injected SQL for node "model.atmosync.mart_market_comparison"
+[0m17:17:34.806846 [debug] [Thread-1 (]: On model.atmosync.int_market_latest: BEGIN
+[0m17:17:34.806846 [debug] [Thread-3 (]: Finished running node test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c
+[0m17:17:34.806846 [debug] [Thread-4 (]: Began running node model.atmosync.int_readings_rated
+[0m17:17:34.806846 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.806846 [debug] [Thread-2 (]: Began executing node model.atmosync.mart_market_comparison
+[0m17:17:34.806846 [info ] [Thread-4 (]: 31 of 52 START sql view model analytics.int_readings_rated ..................... [RUN]
+[0m17:17:34.822253 [debug] [Thread-1 (]: SQL status: OK in 0.012 seconds
+[0m17:17:34.842403 [debug] [Thread-2 (]: Writing runtime sql for node "model.atmosync.mart_market_comparison"
+[0m17:17:34.843404 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_stg_shipments_container_id.9b94bc1edc, now model.atmosync.int_readings_rated)
+[0m17:17:34.843404 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.int_market_latest"
+[0m17:17:34.844385 [debug] [Thread-4 (]: Began compiling node model.atmosync.int_readings_rated
+[0m17:17:34.844385 [debug] [Thread-1 (]: On model.atmosync.int_market_latest: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_market_latest"} */
+
+  
+  create view "atmosync"."analytics"."int_market_latest__dbt_tmp" as (
+    select commodity_id, market_id, price_date as latest_price_date, price_modal_usd_kg
+from (
+    select *, row_number() over (partition by commodity_id, market_id order by price_date desc) as rn
+    from "atmosync"."analytics"."stg_market_prices"
+) t where rn = 1
+  );
+
+[0m17:17:34.847383 [debug] [Thread-4 (]: Writing injected SQL for node "model.atmosync.int_readings_rated"
+[0m17:17:34.848385 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_market_comparison"
+[0m17:17:34.849385 [debug] [Thread-2 (]: On model.atmosync.mart_market_comparison: BEGIN
+[0m17:17:34.849385 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.849385 [debug] [Thread-4 (]: Began executing node model.atmosync.int_readings_rated
+[0m17:17:34.850385 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:34.851386 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.int_market_latest"
+[0m17:17:34.852384 [debug] [Thread-4 (]: Writing runtime sql for node "model.atmosync.int_readings_rated"
+[0m17:17:34.852384 [debug] [Thread-2 (]: SQL status: OK in 0.004 seconds
+[0m17:17:34.852384 [debug] [Thread-1 (]: On model.atmosync.int_market_latest: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_market_latest"} */
+alter view "atmosync"."analytics"."int_market_latest__dbt_tmp" rename to "int_market_latest"
+[0m17:17:34.852384 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_market_comparison"
+[0m17:17:34.852384 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_readings_rated"
+[0m17:17:34.852384 [debug] [Thread-2 (]: On model.atmosync.mart_market_comparison: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_market_comparison"} */
+
+    
+
+    create  table
+      "atmosync"."analytics"."mart_market_comparison__dbt_tmp"
+  
+    
+    as (
+      -- Daily prices with 7-day moving average and premium vs the cross-market average (window functions).
+select price_date, market_id, commodity_id, price_modal_usd_kg,
+       avg(price_modal_usd_kg) over (partition by market_id, commodity_id order by price_date
+            rows between 6 preceding and current row) as modal_7d_avg,
+       price_modal_usd_kg - avg(price_modal_usd_kg) over (partition by commodity_id, price_date) as premium_vs_all_markets,
+       rank() over (partition by commodity_id, price_date order by price_modal_usd_kg desc) as price_rank
+from "atmosync"."analytics"."stg_market_prices"
+    );
+    
+  
+[0m17:17:34.856576 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.856576 [debug] [Thread-4 (]: On model.atmosync.int_readings_rated: BEGIN
+[0m17:17:34.856576 [debug] [Thread-1 (]: On model.atmosync.int_market_latest: COMMIT
+[0m17:17:34.856576 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.856576 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.int_market_latest"
+[0m17:17:34.856576 [debug] [Thread-1 (]: On model.atmosync.int_market_latest: COMMIT
+[0m17:17:34.856576 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.856576 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_readings_rated"
+[0m17:17:34.856576 [debug] [Thread-4 (]: On model.atmosync.int_readings_rated: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_readings_rated"} */
+
+  
+  create view "atmosync"."analytics"."int_readings_rated__dbt_tmp" as (
+    
+-- Per-reading shelf-life burn rate (transparent heuristic; see docs/methodology/methodology.md)
+with base as (
+    select *, lag(reading_ts) over (partition by container_id order by reading_ts) as prev_ts
+    from "atmosync"."analytics"."stg_sensor_events"
+),
+calc as (
+    select *,
+        least(coalesce(
+        (date_diff('second', prev_ts::timestamp, reading_ts::timestamp ))
+    , 0) / 3600.0, 1.0) as dt_hours,
+        (temperature_c < 5.0 or temperature_c > 13.0) as temp_excursion,
+        (humidity_pct  < 85.0  or humidity_pct  > 95.0) as rh_excursion,
+        power(2.5, (greatest(temperature_c, 5.0) - 7.0) / 10.0)
+          * (1 + 0.25 * greatest(85.0 - humidity_pct, 0) / 10.0) as burn_rate
+    from base
+)
+select *,
+    (temp_excursion or rh_excursion) as is_excursion,
+    dt_hours * burn_rate / (21 * 24.0) as life_consumed_increment
+from calc
+  );
+
+[0m17:17:34.856576 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.856576 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.int_market_latest"
+[0m17:17:34.856576 [debug] [Thread-2 (]: SQL status: OK in 0.010 seconds
+[0m17:17:34.856576 [debug] [Thread-4 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.868077 [debug] [Thread-1 (]: On model.atmosync.int_market_latest: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_market_latest"} */
+
+      drop view if exists "atmosync"."analytics"."int_market_latest__dbt_backup" cascade
+    
+[0m17:17:34.868077 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_market_comparison"
+[0m17:17:34.868077 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_readings_rated"
+[0m17:17:34.868077 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.868077 [debug] [Thread-2 (]: On model.atmosync.mart_market_comparison: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_market_comparison"} */
+alter table "atmosync"."analytics"."mart_market_comparison__dbt_tmp" rename to "mart_market_comparison"
+[0m17:17:34.868077 [debug] [Thread-4 (]: On model.atmosync.int_readings_rated: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_readings_rated"} */
+alter view "atmosync"."analytics"."int_readings_rated__dbt_tmp" rename to "int_readings_rated"
+[0m17:17:34.868077 [debug] [Thread-1 (]: On model.atmosync.int_market_latest: Close
+[0m17:17:34.868077 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.868077 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.868077 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF78E3F90>]}
+[0m17:17:34.868077 [debug] [Thread-2 (]: On model.atmosync.mart_market_comparison: COMMIT
+[0m17:17:34.868077 [debug] [Thread-4 (]: On model.atmosync.int_readings_rated: COMMIT
+[0m17:17:34.868077 [info ] [Thread-1 (]: 29 of 52 OK created sql view model analytics.int_market_latest ................. [[32mOK[0m in 0.08s]
+[0m17:17:34.868077 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_market_comparison"
+[0m17:17:34.868077 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_readings_rated"
+[0m17:17:34.883548 [debug] [Thread-1 (]: Finished running node model.atmosync.int_market_latest
+[0m17:17:34.883548 [debug] [Thread-2 (]: On model.atmosync.mart_market_comparison: COMMIT
+[0m17:17:34.883548 [debug] [Thread-4 (]: On model.atmosync.int_readings_rated: COMMIT
+[0m17:17:34.883548 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m17:17:34.883548 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_market_comparison"
+[0m17:17:34.883548 [debug] [Thread-4 (]: SQL status: OK in 0.005 seconds
+[0m17:17:34.883548 [debug] [Thread-2 (]: On model.atmosync.mart_market_comparison: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_market_comparison"} */
+
+      drop table if exists "atmosync"."analytics"."mart_market_comparison__dbt_backup" cascade
+    
+[0m17:17:34.883548 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_readings_rated"
+[0m17:17:34.883548 [debug] [Thread-4 (]: On model.atmosync.int_readings_rated: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_readings_rated"} */
+
+      drop view if exists "atmosync"."analytics"."int_readings_rated__dbt_backup" cascade
+    
+[0m17:17:34.883548 [debug] [Thread-2 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.883548 [debug] [Thread-2 (]: On model.atmosync.mart_market_comparison: Close
+[0m17:17:34.883548 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.883548 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF78A7710>]}
+[0m17:17:34.883548 [debug] [Thread-4 (]: On model.atmosync.int_readings_rated: Close
+[0m17:17:34.883548 [info ] [Thread-2 (]: 30 of 52 OK created sql table model analytics.mart_market_comparison ........... [[32mOK[0m in 0.08s]
+[0m17:17:34.883548 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF791DD90>]}
+[0m17:17:34.883548 [debug] [Thread-2 (]: Finished running node model.atmosync.mart_market_comparison
+[0m17:17:34.883548 [info ] [Thread-4 (]: 31 of 52 OK created sql view model analytics.int_readings_rated ................ [[32mOK[0m in 0.04s]
+[0m17:17:34.899182 [debug] [Thread-4 (]: Finished running node model.atmosync.int_readings_rated
+[0m17:17:34.899182 [debug] [Thread-3 (]: Began running node model.atmosync.int_container_last_reading
+[0m17:17:34.899182 [debug] [Thread-1 (]: Began running node model.atmosync.mart_sensor_hourly
+[0m17:17:34.899182 [info ] [Thread-3 (]: 32 of 52 START sql view model analytics.int_container_last_reading ............. [RUN]
+[0m17:17:34.901673 [info ] [Thread-1 (]: 33 of 52 START sql table model analytics.mart_sensor_hourly .................... [RUN]
+[0m17:17:34.901673 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_stg_shipments_shipment_id.61ce1cfa9c, now model.atmosync.int_container_last_reading)
+[0m17:17:34.901673 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.atmosync.int_market_latest, now model.atmosync.mart_sensor_hourly)
+[0m17:17:34.901673 [debug] [Thread-3 (]: Began compiling node model.atmosync.int_container_last_reading
+[0m17:17:34.901673 [debug] [Thread-1 (]: Began compiling node model.atmosync.mart_sensor_hourly
+[0m17:17:34.901673 [debug] [Thread-3 (]: Writing injected SQL for node "model.atmosync.int_container_last_reading"
+[0m17:17:34.901673 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync.mart_sensor_hourly"
+[0m17:17:34.901673 [debug] [Thread-1 (]: Began executing node model.atmosync.mart_sensor_hourly
+[0m17:17:34.901673 [debug] [Thread-3 (]: Began executing node model.atmosync.int_container_last_reading
+[0m17:17:34.901673 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync.mart_sensor_hourly"
+[0m17:17:34.901673 [debug] [Thread-3 (]: Writing runtime sql for node "model.atmosync.int_container_last_reading"
+[0m17:17:34.901673 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_sensor_hourly"
+[0m17:17:34.901673 [debug] [Thread-1 (]: On model.atmosync.mart_sensor_hourly: BEGIN
+[0m17:17:34.901673 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.int_container_last_reading"
+[0m17:17:34.901673 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:34.901673 [debug] [Thread-3 (]: On model.atmosync.int_container_last_reading: BEGIN
+[0m17:17:34.915092 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:34.915092 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.915092 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.915092 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_sensor_hourly"
+[0m17:17:34.915092 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.int_container_last_reading"
+[0m17:17:34.915092 [debug] [Thread-1 (]: On model.atmosync.mart_sensor_hourly: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_sensor_hourly"} */
+
+    
+
+    create  table
+      "atmosync"."analytics"."mart_sensor_hourly__dbt_tmp"
+  
+    
+    as (
+      select container_id, date_trunc('hour', reading_ts) as hour_ts,
+       avg(temperature_c) as avg_temp_c, max(temperature_c) as max_temp_c,
+       avg(humidity_pct) as avg_humidity_pct, avg(vibration_g) as avg_vibration_g,
+       sum(case when is_excursion then 1 else 0 end) as excursion_readings, count(*) as reading_count
+from "atmosync"."analytics"."int_readings_rated"
+group by container_id, date_trunc('hour', reading_ts)
+    );
+    
+  
+[0m17:17:34.915092 [debug] [Thread-3 (]: On model.atmosync.int_container_last_reading: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_container_last_reading"} */
+
+  
+  create view "atmosync"."analytics"."int_container_last_reading__dbt_tmp" as (
+    select container_id, reading_ts as last_reading_ts, latitude as last_latitude, longitude as last_longitude
+from (
+    select *, row_number() over (partition by container_id order by reading_ts desc) as rn
+    from "atmosync"."analytics"."int_readings_rated"
+) t where rn = 1
+  );
+
+[0m17:17:34.915092 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.915092 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.int_container_last_reading"
+[0m17:17:34.915092 [debug] [Thread-3 (]: On model.atmosync.int_container_last_reading: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_container_last_reading"} */
+alter view "atmosync"."analytics"."int_container_last_reading__dbt_tmp" rename to "int_container_last_reading"
+[0m17:17:34.915092 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.915092 [debug] [Thread-3 (]: On model.atmosync.int_container_last_reading: COMMIT
+[0m17:17:34.915092 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.int_container_last_reading"
+[0m17:17:34.915092 [debug] [Thread-3 (]: On model.atmosync.int_container_last_reading: COMMIT
+[0m17:17:34.915092 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.915092 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.int_container_last_reading"
+[0m17:17:34.915092 [debug] [Thread-3 (]: On model.atmosync.int_container_last_reading: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_container_last_reading"} */
+
+      drop view if exists "atmosync"."analytics"."int_container_last_reading__dbt_backup" cascade
+    
+[0m17:17:34.915092 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.930895 [debug] [Thread-3 (]: On model.atmosync.int_container_last_reading: Close
+[0m17:17:34.930895 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF6284C90>]}
+[0m17:17:34.930895 [info ] [Thread-3 (]: 32 of 52 OK created sql view model analytics.int_container_last_reading ........ [[32mOK[0m in 0.03s]
+[0m17:17:34.930895 [debug] [Thread-3 (]: Finished running node model.atmosync.int_container_last_reading
+[0m17:17:34.930895 [debug] [Thread-4 (]: Began running node model.atmosync.int_container_status
+[0m17:17:34.935899 [info ] [Thread-4 (]: 34 of 52 START sql view model analytics.int_container_status ................... [RUN]
+[0m17:17:34.935899 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.atmosync.int_readings_rated, now model.atmosync.int_container_status)
+[0m17:17:34.935899 [debug] [Thread-4 (]: Began compiling node model.atmosync.int_container_status
+[0m17:17:34.935899 [debug] [Thread-4 (]: Writing injected SQL for node "model.atmosync.int_container_status"
+[0m17:17:34.935899 [debug] [Thread-4 (]: Began executing node model.atmosync.int_container_status
+[0m17:17:34.948752 [debug] [Thread-4 (]: Writing runtime sql for node "model.atmosync.int_container_status"
+[0m17:17:34.949753 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_container_status"
+[0m17:17:34.949753 [debug] [Thread-4 (]: On model.atmosync.int_container_status: BEGIN
+[0m17:17:34.950753 [debug] [Thread-1 (]: SQL status: OK in 0.033 seconds
+[0m17:17:34.950753 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:34.952752 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_sensor_hourly"
+[0m17:17:34.952752 [debug] [Thread-1 (]: On model.atmosync.mart_sensor_hourly: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_sensor_hourly"} */
+alter table "atmosync"."analytics"."mart_sensor_hourly__dbt_tmp" rename to "mart_sensor_hourly"
+[0m17:17:34.952752 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:34.953754 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_container_status"
+[0m17:17:34.953754 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.954824 [debug] [Thread-4 (]: On model.atmosync.int_container_status: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_container_status"} */
+
+  
+  create view "atmosync"."analytics"."int_container_status__dbt_tmp" as (
+    -- One row per container: consumed life, recent burn rate, quality window, risk score + category.
+with rated as (select * from "atmosync"."analytics"."int_readings_rated"),
+last_r as (select * from "atmosync"."analytics"."int_container_last_reading"),
+as_of as (select max(reading_ts) as as_of_ts from rated),
+agg as (
+    select container_id,
+           count(*) as reading_count,
+           avg(temperature_c) as avg_temp_c, max(temperature_c) as max_temp_c,
+           avg(humidity_pct) as avg_humidity_pct,
+           sum(case when temp_excursion then 1 else 0 end) as temp_excursion_count,
+           sum(case when rh_excursion then 1 else 0 end) as rh_excursion_count,
+           avg(case when is_excursion then 1.0 else 0.0 end) as excursion_share,
+           sum(life_consumed_increment) as in_transit_consumed
+    from rated group by container_id
+),
+recent as (
+    select r.container_id, avg(r.burn_rate) as recent_burn_rate
+    from rated r join last_r l on r.container_id = l.container_id
+    where r.reading_ts >= 
+
+    (l.last_reading_ts + cast(-60 as bigint) * interval 1 minute)
+    group by r.container_id
+),
+joined as (
+    select s.container_id, s.shipment_id, s.commodity_id, s.quantity_kg, s.planned_destination_id,
+           a.reading_count, a.avg_temp_c, a.max_temp_c, a.avg_humidity_pct,
+           a.temp_excursion_count, a.rh_excursion_count, a.excursion_share,
+           least(greatest(s.pre_loading_life_consumed + a.in_transit_consumed, 0), 1) as life_consumed_fraction,
+           rc.recent_burn_rate,
+           l.last_reading_ts, l.last_latitude, l.last_longitude, ao.as_of_ts,
+           
+    (2 * 6371.0 * asin(sqrt(
+        power(sin(radians(d.latitude - l.last_latitude) / 2), 2)
+        + cos(radians(l.last_latitude)) * cos(radians(d.latitude)) * power(sin(radians(d.longitude - l.last_longitude) / 2), 2)
+    )) * 1.25)
+ as distance_to_destination_km
+    from "atmosync"."analytics"."stg_shipments" s
+    join agg a on a.container_id = s.container_id
+    join recent rc on rc.container_id = s.container_id
+    join last_r l on l.container_id = s.container_id
+    join "atmosync"."analytics"."stg_locations" d on d.location_id = s.planned_destination_id
+    cross join as_of ao
+),
+calc as (
+    select *,
+        21 * 24.0 * (1 - life_consumed_fraction) as remaining_life_hours,
+        distance_to_destination_km / 70 as hours_to_destination
+    from joined
+),
+calc2 as (
+    select *,
+        greatest(remaining_life_hours - 72, 0) / greatest(recent_burn_rate, 0.01) as quality_window_hours
+    from calc
+),
+calc3 as (
+    select *, quality_window_hours - hours_to_destination as slack_hours from calc2
+),
+scored as (
+    select *,
+        100 * ( 0.25      * least(greatest((recent_burn_rate - 1) / (4.0 - 1), 0), 1)
+              + 0.5    * least(greatest(1 - slack_hours / 72, 0), 1)
+              + 0.15 * excursion_share
+              + 0.1  * life_consumed_fraction ) as risk_score
+    from calc3
+)
+select *,
+    
+        (date_diff('second', last_reading_ts::timestamp, as_of_ts::timestamp ))
+     / 60.0 as minutes_since_last_reading,
+    case when slack_hours <= 0 then 'CRITICAL'
+         when slack_hours < 24 then 'HIGH'
+         when risk_score >= 30 then 'MEDIUM'
+         else 'LOW' end as risk_category
+from scored
+  );
+
+[0m17:17:34.955829 [debug] [Thread-1 (]: On model.atmosync.mart_sensor_hourly: COMMIT
+[0m17:17:34.955829 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_sensor_hourly"
+[0m17:17:34.956829 [debug] [Thread-1 (]: On model.atmosync.mart_sensor_hourly: COMMIT
+[0m17:17:34.957831 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.959832 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_sensor_hourly"
+[0m17:17:34.959832 [debug] [Thread-1 (]: On model.atmosync.mart_sensor_hourly: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_sensor_hourly"} */
+
+      drop table if exists "atmosync"."analytics"."mart_sensor_hourly__dbt_backup" cascade
+    
+[0m17:17:34.959832 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.960828 [debug] [Thread-1 (]: On model.atmosync.mart_sensor_hourly: Close
+[0m17:17:34.960828 [debug] [Thread-4 (]: SQL status: OK in 0.005 seconds
+[0m17:17:34.961832 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF7718E90>]}
+[0m17:17:34.961832 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_container_status"
+[0m17:17:34.961832 [info ] [Thread-1 (]: 33 of 52 OK created sql table model analytics.mart_sensor_hourly ............... [[32mOK[0m in 0.06s]
+[0m17:17:34.961832 [debug] [Thread-4 (]: On model.atmosync.int_container_status: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_container_status"} */
+alter view "atmosync"."analytics"."int_container_status__dbt_tmp" rename to "int_container_status"
+[0m17:17:34.961832 [debug] [Thread-1 (]: Finished running node model.atmosync.mart_sensor_hourly
+[0m17:17:34.961832 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.961832 [debug] [Thread-4 (]: On model.atmosync.int_container_status: COMMIT
+[0m17:17:34.961832 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_container_status"
+[0m17:17:34.961832 [debug] [Thread-4 (]: On model.atmosync.int_container_status: COMMIT
+[0m17:17:34.961832 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:34.961832 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.int_container_status"
+[0m17:17:34.961832 [debug] [Thread-4 (]: On model.atmosync.int_container_status: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.int_container_status"} */
+
+      drop view if exists "atmosync"."analytics"."int_container_status__dbt_backup" cascade
+    
+[0m17:17:34.961832 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:34.961832 [debug] [Thread-4 (]: On model.atmosync.int_container_status: Close
+[0m17:17:34.961832 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF78A3090>]}
+[0m17:17:34.961832 [info ] [Thread-4 (]: 34 of 52 OK created sql view model analytics.int_container_status .............. [[32mOK[0m in 0.03s]
+[0m17:17:34.961832 [debug] [Thread-4 (]: Finished running node model.atmosync.int_container_status
+[0m17:17:34.961832 [debug] [Thread-3 (]: Began running node test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2
+[0m17:17:34.961832 [debug] [Thread-2 (]: Began running node test.atmosync.not_null_int_container_status_container_id.30408d2808
+[0m17:17:34.961832 [debug] [Thread-1 (]: Began running node test.atmosync.not_null_int_container_status_risk_score.827c48c48a
+[0m17:17:34.961832 [debug] [Thread-4 (]: Began running node test.atmosync.unique_int_container_status_container_id.5de39e0644
+[0m17:17:34.977673 [info ] [Thread-3 (]: 35 of 52 START test accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL  [RUN]
+[0m17:17:34.977673 [info ] [Thread-2 (]: 36 of 52 START test not_null_int_container_status_container_id ................. [RUN]
+[0m17:17:34.977673 [info ] [Thread-1 (]: 37 of 52 START test not_null_int_container_status_risk_score ................... [RUN]
+[0m17:17:34.977673 [info ] [Thread-4 (]: 38 of 52 START test unique_int_container_status_container_id ................... [RUN]
+[0m17:17:34.977673 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.atmosync.int_container_last_reading, now test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2)
+[0m17:17:34.977673 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.atmosync.mart_market_comparison, now test.atmosync.not_null_int_container_status_container_id.30408d2808)
+[0m17:17:34.977673 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.atmosync.mart_sensor_hourly, now test.atmosync.not_null_int_container_status_risk_score.827c48c48a)
+[0m17:17:34.977673 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.atmosync.int_container_status, now test.atmosync.unique_int_container_status_container_id.5de39e0644)
+[0m17:17:34.977673 [debug] [Thread-3 (]: Began compiling node test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2
+[0m17:17:34.977673 [debug] [Thread-2 (]: Began compiling node test.atmosync.not_null_int_container_status_container_id.30408d2808
+[0m17:17:34.977673 [debug] [Thread-1 (]: Began compiling node test.atmosync.not_null_int_container_status_risk_score.827c48c48a
+[0m17:17:34.977673 [debug] [Thread-4 (]: Began compiling node test.atmosync.unique_int_container_status_container_id.5de39e0644
+[0m17:17:34.977673 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2"
+[0m17:17:34.977673 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.not_null_int_container_status_container_id.30408d2808"
+[0m17:17:34.993815 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.not_null_int_container_status_risk_score.827c48c48a"
+[0m17:17:34.993815 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.unique_int_container_status_container_id.5de39e0644"
+[0m17:17:34.993815 [debug] [Thread-3 (]: Began executing node test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2
+[0m17:17:34.993815 [debug] [Thread-2 (]: Began executing node test.atmosync.not_null_int_container_status_container_id.30408d2808
+[0m17:17:34.993815 [debug] [Thread-1 (]: Began executing node test.atmosync.not_null_int_container_status_risk_score.827c48c48a
+[0m17:17:34.993815 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2"
+[0m17:17:34.993815 [debug] [Thread-4 (]: Began executing node test.atmosync.unique_int_container_status_container_id.5de39e0644
+[0m17:17:34.993815 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.not_null_int_container_status_container_id.30408d2808"
+[0m17:17:34.993815 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.not_null_int_container_status_risk_score.827c48c48a"
+[0m17:17:35.009764 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.unique_int_container_status_container_id.5de39e0644"
+[0m17:17:35.010483 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2"
+[0m17:17:35.010483 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_int_container_status_container_id.30408d2808"
+[0m17:17:35.010483 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.not_null_int_container_status_risk_score.827c48c48a"
+[0m17:17:35.010483 [debug] [Thread-3 (]: On test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2: BEGIN
+[0m17:17:35.010483 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_int_container_status_container_id.5de39e0644"
+[0m17:17:35.010483 [debug] [Thread-2 (]: On test.atmosync.not_null_int_container_status_container_id.30408d2808: BEGIN
+[0m17:17:35.010483 [debug] [Thread-1 (]: On test.atmosync.not_null_int_container_status_risk_score.827c48c48a: BEGIN
+[0m17:17:35.010483 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:35.010483 [debug] [Thread-4 (]: On test.atmosync.unique_int_container_status_container_id.5de39e0644: BEGIN
+[0m17:17:35.010483 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:35.010483 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:35.010483 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:35.010483 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.010483 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.010483 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.010483 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.010483 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2"
+[0m17:17:35.010483 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_int_container_status_container_id.30408d2808"
+[0m17:17:35.010483 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.not_null_int_container_status_risk_score.827c48c48a"
+[0m17:17:35.010483 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_int_container_status_container_id.5de39e0644"
+[0m17:17:35.010483 [debug] [Thread-3 (]: On test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        risk_category as value_field,
+        count(*) as n_records
+
+    from "atmosync"."analytics"."int_container_status"
+    group by risk_category
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'LOW','MEDIUM','HIGH','CRITICAL'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.010483 [debug] [Thread-2 (]: On test.atmosync.not_null_int_container_status_container_id.30408d2808: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_int_container_status_container_id.30408d2808"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select container_id
+from "atmosync"."analytics"."int_container_status"
+where container_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.010483 [debug] [Thread-1 (]: On test.atmosync.not_null_int_container_status_risk_score.827c48c48a: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_int_container_status_risk_score.827c48c48a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select risk_score
+from "atmosync"."analytics"."int_container_status"
+where risk_score is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.010483 [debug] [Thread-4 (]: On test.atmosync.unique_int_container_status_container_id.5de39e0644: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_int_container_status_container_id.5de39e0644"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    container_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."int_container_status"
+where container_id is not null
+group by container_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.092062 [debug] [Thread-2 (]: SQL status: OK in 0.075 seconds
+[0m17:17:35.103650 [debug] [Thread-2 (]: On test.atmosync.not_null_int_container_status_container_id.30408d2808: ROLLBACK
+[0m17:17:35.103650 [debug] [Thread-2 (]: On test.atmosync.not_null_int_container_status_container_id.30408d2808: Close
+[0m17:17:35.103650 [debug] [Thread-3 (]: SQL status: OK in 0.085 seconds
+[0m17:17:35.103650 [info ] [Thread-2 (]: 36 of 52 PASS not_null_int_container_status_container_id ....................... [[32mPASS[0m in 0.13s]
+[0m17:17:35.103650 [debug] [Thread-2 (]: Finished running node test.atmosync.not_null_int_container_status_container_id.30408d2808
+[0m17:17:35.111076 [debug] [Thread-3 (]: On test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2: ROLLBACK
+[0m17:17:35.111076 [debug] [Thread-3 (]: On test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2: Close
+[0m17:17:35.111076 [debug] [Thread-1 (]: SQL status: OK in 0.094 seconds
+[0m17:17:35.111076 [info ] [Thread-3 (]: 35 of 52 PASS accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL  [[32mPASS[0m in 0.13s]
+[0m17:17:35.111076 [debug] [Thread-3 (]: Finished running node test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2
+[0m17:17:35.111076 [debug] [Thread-4 (]: SQL status: OK in 0.097 seconds
+[0m17:17:35.120172 [debug] [Thread-1 (]: On test.atmosync.not_null_int_container_status_risk_score.827c48c48a: ROLLBACK
+[0m17:17:35.120172 [debug] [Thread-1 (]: On test.atmosync.not_null_int_container_status_risk_score.827c48c48a: Close
+[0m17:17:35.120172 [debug] [Thread-4 (]: On test.atmosync.unique_int_container_status_container_id.5de39e0644: ROLLBACK
+[0m17:17:35.120172 [info ] [Thread-1 (]: 37 of 52 PASS not_null_int_container_status_risk_score ......................... [[32mPASS[0m in 0.14s]
+[0m17:17:35.120172 [debug] [Thread-4 (]: On test.atmosync.unique_int_container_status_container_id.5de39e0644: Close
+[0m17:17:35.120172 [debug] [Thread-1 (]: Finished running node test.atmosync.not_null_int_container_status_risk_score.827c48c48a
+[0m17:17:35.120172 [info ] [Thread-4 (]: 38 of 52 PASS unique_int_container_status_container_id ......................... [[32mPASS[0m in 0.14s]
+[0m17:17:35.127382 [debug] [Thread-4 (]: Finished running node test.atmosync.unique_int_container_status_container_id.5de39e0644
+[0m17:17:35.127382 [debug] [Thread-2 (]: Began running node model.atmosync.mart_arbitrage_options
+[0m17:17:35.127382 [debug] [Thread-3 (]: Began running node model.atmosync.mart_container_health
+[0m17:17:35.127382 [debug] [Thread-1 (]: Began running node model.atmosync.mart_shipment_risk
+[0m17:17:35.127382 [info ] [Thread-2 (]: 39 of 52 START sql table model analytics.mart_arbitrage_options ................ [RUN]
+[0m17:17:35.127382 [info ] [Thread-3 (]: 40 of 52 START sql table model analytics.mart_container_health ................. [RUN]
+[0m17:17:35.127382 [info ] [Thread-1 (]: 41 of 52 START sql table model analytics.mart_shipment_risk .................... [RUN]
+[0m17:17:35.127382 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_int_container_status_container_id.30408d2808, now model.atmosync.mart_arbitrage_options)
+[0m17:17:35.127382 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.accepted_values_int_container_status_risk_category__LOW__MEDIUM__HIGH__CRITICAL.f4902f8bc2, now model.atmosync.mart_container_health)
+[0m17:17:35.127382 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_int_container_status_risk_score.827c48c48a, now model.atmosync.mart_shipment_risk)
+[0m17:17:35.127382 [debug] [Thread-2 (]: Began compiling node model.atmosync.mart_arbitrage_options
+[0m17:17:35.127382 [debug] [Thread-3 (]: Began compiling node model.atmosync.mart_container_health
+[0m17:17:35.127382 [debug] [Thread-1 (]: Began compiling node model.atmosync.mart_shipment_risk
+[0m17:17:35.134985 [debug] [Thread-2 (]: Writing injected SQL for node "model.atmosync.mart_arbitrage_options"
+[0m17:17:35.134985 [debug] [Thread-3 (]: Writing injected SQL for node "model.atmosync.mart_container_health"
+[0m17:17:35.134985 [debug] [Thread-1 (]: Writing injected SQL for node "model.atmosync.mart_shipment_risk"
+[0m17:17:35.134985 [debug] [Thread-2 (]: Began executing node model.atmosync.mart_arbitrage_options
+[0m17:17:35.143075 [debug] [Thread-3 (]: Began executing node model.atmosync.mart_container_health
+[0m17:17:35.143075 [debug] [Thread-1 (]: Began executing node model.atmosync.mart_shipment_risk
+[0m17:17:35.143075 [debug] [Thread-2 (]: Writing runtime sql for node "model.atmosync.mart_arbitrage_options"
+[0m17:17:35.143075 [debug] [Thread-3 (]: Writing runtime sql for node "model.atmosync.mart_container_health"
+[0m17:17:35.150639 [debug] [Thread-1 (]: Writing runtime sql for node "model.atmosync.mart_shipment_risk"
+[0m17:17:35.150639 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_arbitrage_options"
+[0m17:17:35.150639 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_container_health"
+[0m17:17:35.150639 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_shipment_risk"
+[0m17:17:35.150639 [debug] [Thread-2 (]: On model.atmosync.mart_arbitrage_options: BEGIN
+[0m17:17:35.150639 [debug] [Thread-3 (]: On model.atmosync.mart_container_health: BEGIN
+[0m17:17:35.150639 [debug] [Thread-1 (]: On model.atmosync.mart_shipment_risk: BEGIN
+[0m17:17:35.150639 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:35.150639 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:35.150639 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:35.150639 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.150639 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.150639 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.150639 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_arbitrage_options"
+[0m17:17:35.150639 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_container_health"
+[0m17:17:35.150639 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_shipment_risk"
+[0m17:17:35.150639 [debug] [Thread-2 (]: On model.atmosync.mart_arbitrage_options: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_arbitrage_options"} */
+
+    
+
+    create  table
+      "atmosync"."analytics"."mart_arbitrage_options__dbt_tmp"
+  
+    
+    as (
+      -- One row per (container, candidate market): quality-adjusted net value and benefit vs original route.
+with opts as (
+    select c.container_id, m.market_id, m.price_modal_usd_kg,
+           (m.market_id = c.planned_destination_id) as is_original_destination,
+           c.quantity_kg, c.remaining_life_hours, c.recent_burn_rate,
+           
+    (2 * 6371.0 * asin(sqrt(
+        power(sin(radians(l.latitude - c.last_latitude) / 2), 2)
+        + cos(radians(c.last_latitude)) * cos(radians(l.latitude)) * power(sin(radians(l.longitude - c.last_longitude) / 2), 2)
+    )) * 1.25)
+ as distance_km
+    from "atmosync"."analytics"."int_container_status" c
+    join "atmosync"."analytics"."int_market_latest" m on m.commodity_id = c.commodity_id
+    join "atmosync"."analytics"."stg_locations" l on l.location_id = m.market_id
+),
+t as (
+    select *, distance_km / 70 as transit_hours from opts
+),
+v as (
+    select *, remaining_life_hours - transit_hours * recent_burn_rate as remaining_life_at_arrival_h from t
+),
+w as (
+    select *, 
+    (0.1 + (1 - 0.1)
+      * least(greatest(remaining_life_at_arrival_h / 72, 0), 1))
+ as quality_multiplier,
+           price_modal_usd_kg * quantity_kg as expected_gross_value_usd,
+           distance_km * quantity_kg / 1000.0 * 0.1 as transport_cost_usd,
+           quantity_kg * 0.03 as handling_cost_usd,
+           case when is_original_destination then 0 else 250 end as reroute_fee_usd
+    from v
+),
+x as (
+    select *, expected_gross_value_usd * quality_multiplier as expected_quality_adjusted_value_usd from w
+),
+y as (
+    select *, expected_quality_adjusted_value_usd - transport_cost_usd - handling_cost_usd - reroute_fee_usd as net_value_usd from x
+)
+select *,
+    max(case when is_original_destination then net_value_usd end) over (partition by container_id) as original_net_value_usd,
+    net_value_usd - max(case when is_original_destination then net_value_usd end) over (partition by container_id) as benefit_vs_original_usd
+from y
+    );
+    
+  
+[0m17:17:35.150639 [debug] [Thread-3 (]: On model.atmosync.mart_container_health: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_container_health"} */
+
+    
+
+    create  table
+      "atmosync"."analytics"."mart_container_health__dbt_tmp"
+  
+    
+    as (
+      select * from "atmosync"."analytics"."int_container_status"
+    );
+    
+  
+[0m17:17:35.150639 [debug] [Thread-1 (]: On model.atmosync.mart_shipment_risk: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_shipment_risk"} */
+
+    
+
+    create  table
+      "atmosync"."analytics"."mart_shipment_risk__dbt_tmp"
+  
+    
+    as (
+      -- Shipment-level risk ranking (adds shipment route info to the container status)
+select rank() over (order by c.risk_score desc) as risk_rank,
+       c.shipment_id, c.container_id, s.origin_id, c.planned_destination_id, s.planned_arrival_ts,
+       c.risk_score, c.risk_category, c.life_consumed_fraction, c.remaining_life_hours,
+       c.quality_window_hours, c.hours_to_destination, c.slack_hours, c.recent_burn_rate
+from "atmosync"."analytics"."int_container_status" c
+join "atmosync"."analytics"."stg_shipments" s on s.shipment_id = c.shipment_id
+    );
+    
+  
+[0m17:17:35.250594 [debug] [Thread-3 (]: SQL status: OK in 0.088 seconds
+[0m17:17:35.253498 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_container_health"
+[0m17:17:35.254507 [debug] [Thread-1 (]: SQL status: OK in 0.091 seconds
+[0m17:17:35.255509 [debug] [Thread-3 (]: On model.atmosync.mart_container_health: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_container_health"} */
+alter table "atmosync"."analytics"."mart_container_health__dbt_tmp" rename to "mart_container_health"
+[0m17:17:35.257942 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_shipment_risk"
+[0m17:17:35.257942 [debug] [Thread-1 (]: On model.atmosync.mart_shipment_risk: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_shipment_risk"} */
+alter table "atmosync"."analytics"."mart_shipment_risk__dbt_tmp" rename to "mart_shipment_risk"
+[0m17:17:35.257942 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.261228 [debug] [Thread-3 (]: On model.atmosync.mart_container_health: COMMIT
+[0m17:17:35.262226 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:17:35.262226 [debug] [Thread-2 (]: SQL status: OK in 0.100 seconds
+[0m17:17:35.262226 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_container_health"
+[0m17:17:35.263226 [debug] [Thread-1 (]: On model.atmosync.mart_shipment_risk: COMMIT
+[0m17:17:35.265227 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_arbitrage_options"
+[0m17:17:35.266228 [debug] [Thread-3 (]: On model.atmosync.mart_container_health: COMMIT
+[0m17:17:35.266228 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_shipment_risk"
+[0m17:17:35.266228 [debug] [Thread-2 (]: On model.atmosync.mart_arbitrage_options: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_arbitrage_options"} */
+alter table "atmosync"."analytics"."mart_arbitrage_options__dbt_tmp" rename to "mart_arbitrage_options"
+[0m17:17:35.267533 [debug] [Thread-1 (]: On model.atmosync.mart_shipment_risk: COMMIT
+[0m17:17:35.268552 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.272043 [debug] [Thread-2 (]: On model.atmosync.mart_arbitrage_options: COMMIT
+[0m17:17:35.272043 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:17:35.272043 [debug] [Thread-3 (]: SQL status: OK in 0.005 seconds
+[0m17:17:35.273044 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_arbitrage_options"
+[0m17:17:35.274269 [debug] [Thread-1 (]: Using duckdb connection "model.atmosync.mart_shipment_risk"
+[0m17:17:35.276386 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_container_health"
+[0m17:17:35.276386 [debug] [Thread-2 (]: On model.atmosync.mart_arbitrage_options: COMMIT
+[0m17:17:35.277389 [debug] [Thread-1 (]: On model.atmosync.mart_shipment_risk: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_shipment_risk"} */
+
+      drop table if exists "atmosync"."analytics"."mart_shipment_risk__dbt_backup" cascade
+    
+[0m17:17:35.277389 [debug] [Thread-3 (]: On model.atmosync.mart_container_health: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_container_health"} */
+
+      drop table if exists "atmosync"."analytics"."mart_container_health__dbt_backup" cascade
+    
+[0m17:17:35.278388 [debug] [Thread-1 (]: SQL status: OK in 0.000 seconds
+[0m17:17:35.278388 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.280635 [debug] [Thread-1 (]: On model.atmosync.mart_shipment_risk: Close
+[0m17:17:35.281634 [debug] [Thread-2 (]: SQL status: OK in 0.003 seconds
+[0m17:17:35.282637 [debug] [Thread-3 (]: On model.atmosync.mart_container_health: Close
+[0m17:17:35.283635 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF6074ED0>]}
+[0m17:17:35.284635 [debug] [Thread-2 (]: Using duckdb connection "model.atmosync.mart_arbitrage_options"
+[0m17:17:35.285635 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF78EFD50>]}
+[0m17:17:35.286634 [info ] [Thread-1 (]: 41 of 52 OK created sql table model analytics.mart_shipment_risk ............... [[32mOK[0m in 0.16s]
+[0m17:17:35.286634 [debug] [Thread-2 (]: On model.atmosync.mart_arbitrage_options: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_arbitrage_options"} */
+
+      drop table if exists "atmosync"."analytics"."mart_arbitrage_options__dbt_backup" cascade
+    
+[0m17:17:35.288665 [info ] [Thread-3 (]: 40 of 52 OK created sql table model analytics.mart_container_health ............ [[32mOK[0m in 0.16s]
+[0m17:17:35.289659 [debug] [Thread-1 (]: Finished running node model.atmosync.mart_shipment_risk
+[0m17:17:35.289659 [debug] [Thread-3 (]: Finished running node model.atmosync.mart_container_health
+[0m17:17:35.289659 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.289659 [debug] [Thread-4 (]: Began running node test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70
+[0m17:17:35.289659 [debug] [Thread-1 (]: Began running node test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4
+[0m17:17:35.289659 [debug] [Thread-3 (]: Began running node test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a
+[0m17:17:35.289659 [debug] [Thread-2 (]: On model.atmosync.mart_arbitrage_options: Close
+[0m17:17:35.289659 [info ] [Thread-4 (]: 42 of 52 START test not_null_mart_shipment_risk_shipment_id .................... [RUN]
+[0m17:17:35.289659 [info ] [Thread-1 (]: 43 of 52 START test unique_mart_shipment_risk_shipment_id ...................... [RUN]
+[0m17:17:35.289659 [info ] [Thread-3 (]: 44 of 52 START test not_null_mart_container_health_container_id ................ [RUN]
+[0m17:17:35.289659 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_int_container_status_container_id.5de39e0644, now test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70)
+[0m17:17:35.289659 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FFD880B10>]}
+[0m17:17:35.289659 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.atmosync.mart_shipment_risk, now test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4)
+[0m17:17:35.289659 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly model.atmosync.mart_container_health, now test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a)
+[0m17:17:35.289659 [debug] [Thread-4 (]: Began compiling node test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70
+[0m17:17:35.289659 [info ] [Thread-2 (]: 39 of 52 OK created sql table model analytics.mart_arbitrage_options ........... [[32mOK[0m in 0.16s]
+[0m17:17:35.289659 [debug] [Thread-1 (]: Began compiling node test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4
+[0m17:17:35.289659 [debug] [Thread-3 (]: Began compiling node test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a
+[0m17:17:35.305554 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70"
+[0m17:17:35.305554 [debug] [Thread-2 (]: Finished running node model.atmosync.mart_arbitrage_options
+[0m17:17:35.305554 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4"
+[0m17:17:35.321528 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a"
+[0m17:17:35.321528 [debug] [Thread-2 (]: Began running node test.atmosync.unique_mart_container_health_container_id.214b8ba00f
+[0m17:17:35.321528 [debug] [Thread-4 (]: Began executing node test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70
+[0m17:17:35.324259 [debug] [Thread-1 (]: Began executing node test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4
+[0m17:17:35.321528 [info ] [Thread-2 (]: 45 of 52 START test unique_mart_container_health_container_id .................. [RUN]
+[0m17:17:35.324259 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70"
+[0m17:17:35.324259 [debug] [Thread-3 (]: Began executing node test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a
+[0m17:17:35.324259 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4"
+[0m17:17:35.324259 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly model.atmosync.mart_arbitrage_options, now test.atmosync.unique_mart_container_health_container_id.214b8ba00f)
+[0m17:17:35.324259 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a"
+[0m17:17:35.324259 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70"
+[0m17:17:35.324259 [debug] [Thread-2 (]: Began compiling node test.atmosync.unique_mart_container_health_container_id.214b8ba00f
+[0m17:17:35.324259 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4"
+[0m17:17:35.324259 [debug] [Thread-4 (]: On test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70: BEGIN
+[0m17:17:35.324259 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a"
+[0m17:17:35.337532 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.unique_mart_container_health_container_id.214b8ba00f"
+[0m17:17:35.337532 [debug] [Thread-1 (]: On test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4: BEGIN
+[0m17:17:35.337532 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:35.337532 [debug] [Thread-3 (]: On test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a: BEGIN
+[0m17:17:35.337532 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:35.337532 [debug] [Thread-2 (]: Began executing node test.atmosync.unique_mart_container_health_container_id.214b8ba00f
+[0m17:17:35.344651 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.344651 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:35.344651 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.unique_mart_container_health_container_id.214b8ba00f"
+[0m17:17:35.344651 [debug] [Thread-1 (]: SQL status: OK in 0.004 seconds
+[0m17:17:35.344651 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70"
+[0m17:17:35.344651 [debug] [Thread-3 (]: SQL status: OK in 0.003 seconds
+[0m17:17:35.344651 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4"
+[0m17:17:35.344651 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.unique_mart_container_health_container_id.214b8ba00f"
+[0m17:17:35.344651 [debug] [Thread-4 (]: On test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select shipment_id
+from "atmosync"."analytics"."mart_shipment_risk"
+where shipment_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.344651 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a"
+[0m17:17:35.344651 [debug] [Thread-1 (]: On test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    shipment_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."mart_shipment_risk"
+where shipment_id is not null
+group by shipment_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.344651 [debug] [Thread-2 (]: On test.atmosync.unique_mart_container_health_container_id.214b8ba00f: BEGIN
+[0m17:17:35.344651 [debug] [Thread-3 (]: On test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select container_id
+from "atmosync"."analytics"."mart_container_health"
+where container_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.344651 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.344651 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:35.353510 [debug] [Thread-4 (]: On test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70: ROLLBACK
+[0m17:17:35.353510 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.353510 [debug] [Thread-1 (]: SQL status: OK in 0.003 seconds
+[0m17:17:35.353510 [debug] [Thread-2 (]: SQL status: OK in 0.004 seconds
+[0m17:17:35.353510 [debug] [Thread-4 (]: On test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70: Close
+[0m17:17:35.353510 [debug] [Thread-3 (]: On test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a: ROLLBACK
+[0m17:17:35.353510 [debug] [Thread-1 (]: On test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4: ROLLBACK
+[0m17:17:35.353510 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.unique_mart_container_health_container_id.214b8ba00f"
+[0m17:17:35.353510 [info ] [Thread-4 (]: 42 of 52 PASS not_null_mart_shipment_risk_shipment_id .......................... [[32mPASS[0m in 0.06s]
+[0m17:17:35.353510 [debug] [Thread-3 (]: On test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a: Close
+[0m17:17:35.353510 [debug] [Thread-2 (]: On test.atmosync.unique_mart_container_health_container_id.214b8ba00f: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_mart_container_health_container_id.214b8ba00f"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    container_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."mart_container_health"
+where container_id is not null
+group by container_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.353510 [debug] [Thread-1 (]: On test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4: Close
+[0m17:17:35.353510 [debug] [Thread-4 (]: Finished running node test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70
+[0m17:17:35.353510 [info ] [Thread-3 (]: 44 of 52 PASS not_null_mart_container_health_container_id ...................... [[32mPASS[0m in 0.06s]
+[0m17:17:35.353510 [info ] [Thread-1 (]: 43 of 52 PASS unique_mart_shipment_risk_shipment_id ............................ [[32mPASS[0m in 0.06s]
+[0m17:17:35.353510 [debug] [Thread-4 (]: Began running node model.atmosync.mart_arbitrage_recommendations
+[0m17:17:35.353510 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.353510 [debug] [Thread-3 (]: Finished running node test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a
+[0m17:17:35.353510 [debug] [Thread-1 (]: Finished running node test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4
+[0m17:17:35.353510 [info ] [Thread-4 (]: 46 of 52 START sql table model analytics.mart_arbitrage_recommendations ........ [RUN]
+[0m17:17:35.353510 [debug] [Thread-2 (]: On test.atmosync.unique_mart_container_health_container_id.214b8ba00f: ROLLBACK
+[0m17:17:35.353510 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_mart_shipment_risk_shipment_id.91d1612c70, now model.atmosync.mart_arbitrage_recommendations)
+[0m17:17:35.369374 [debug] [Thread-2 (]: On test.atmosync.unique_mart_container_health_container_id.214b8ba00f: Close
+[0m17:17:35.369374 [debug] [Thread-4 (]: Began compiling node model.atmosync.mart_arbitrage_recommendations
+[0m17:17:35.369374 [info ] [Thread-2 (]: 45 of 52 PASS unique_mart_container_health_container_id ........................ [[32mPASS[0m in 0.05s]
+[0m17:17:35.369374 [debug] [Thread-4 (]: Writing injected SQL for node "model.atmosync.mart_arbitrage_recommendations"
+[0m17:17:35.369374 [debug] [Thread-2 (]: Finished running node test.atmosync.unique_mart_container_health_container_id.214b8ba00f
+[0m17:17:35.369374 [debug] [Thread-4 (]: Began executing node model.atmosync.mart_arbitrage_recommendations
+[0m17:17:35.369374 [debug] [Thread-4 (]: Writing runtime sql for node "model.atmosync.mart_arbitrage_recommendations"
+[0m17:17:35.369374 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.mart_arbitrage_recommendations"
+[0m17:17:35.369374 [debug] [Thread-4 (]: On model.atmosync.mart_arbitrage_recommendations: BEGIN
+[0m17:17:35.369374 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:35.369374 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.369374 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.mart_arbitrage_recommendations"
+[0m17:17:35.369374 [debug] [Thread-4 (]: On model.atmosync.mart_arbitrage_recommendations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_arbitrage_recommendations"} */
+
+    
+
+    create  table
+      "atmosync"."analytics"."mart_arbitrage_recommendations__dbt_tmp"
+  
+    
+    as (
+      -- One row per container with the best alternative market and the recommended action.
+-- Rule: REROUTE only if the best quality-adjusted benefit clears the threshold AND the original
+-- route would degrade the fruit (quality multiplier < 1). A higher price alone never triggers it.
+with ranked as (
+    select *, row_number() over (partition by container_id order by benefit_vs_original_usd desc, market_id asc) as rn
+    from "atmosync"."analytics"."mart_arbitrage_options" where not is_original_destination
+),
+best as (select * from ranked where rn = 1),
+orig as (select * from "atmosync"."analytics"."mart_arbitrage_options" where is_original_destination)
+select c.container_id, c.shipment_id, c.risk_category,
+       o.market_id as original_destination, o.quality_multiplier as original_quality_multiplier,
+       o.net_value_usd as original_net_value_usd,
+       b.market_id as best_alternative, b.net_value_usd as best_alt_net_value_usd,
+       b.benefit_vs_original_usd as best_benefit_usd,
+       greatest(500, 0.03 * abs(o.net_value_usd)) as benefit_threshold_usd,
+       case when b.benefit_vs_original_usd >= greatest(500, 0.03 * abs(o.net_value_usd))
+                 and o.quality_multiplier < 1.0 then 'REROUTE'
+            when c.risk_category in ('MEDIUM', 'HIGH', 'CRITICAL') then 'MONITOR'
+            else 'NO_ACTION' end as recommended_action
+from "atmosync"."analytics"."int_container_status" c
+join orig o on o.container_id = c.container_id
+join best b on b.container_id = c.container_id
+    );
+    
+  
+[0m17:17:35.415563 [debug] [Thread-4 (]: SQL status: OK in 0.035 seconds
+[0m17:17:35.415563 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.mart_arbitrage_recommendations"
+[0m17:17:35.415563 [debug] [Thread-4 (]: On model.atmosync.mart_arbitrage_recommendations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_arbitrage_recommendations"} */
+alter table "atmosync"."analytics"."mart_arbitrage_recommendations__dbt_tmp" rename to "mart_arbitrage_recommendations"
+[0m17:17:35.415563 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.415563 [debug] [Thread-4 (]: On model.atmosync.mart_arbitrage_recommendations: COMMIT
+[0m17:17:35.415563 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.mart_arbitrage_recommendations"
+[0m17:17:35.415563 [debug] [Thread-4 (]: On model.atmosync.mart_arbitrage_recommendations: COMMIT
+[0m17:17:35.415563 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.415563 [debug] [Thread-4 (]: Using duckdb connection "model.atmosync.mart_arbitrage_recommendations"
+[0m17:17:35.415563 [debug] [Thread-4 (]: On model.atmosync.mart_arbitrage_recommendations: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_arbitrage_recommendations"} */
+
+      drop table if exists "atmosync"."analytics"."mart_arbitrage_recommendations__dbt_backup" cascade
+    
+[0m17:17:35.415563 [debug] [Thread-4 (]: SQL status: OK in 0.000 seconds
+[0m17:17:35.415563 [debug] [Thread-4 (]: On model.atmosync.mart_arbitrage_recommendations: Close
+[0m17:17:35.415563 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF77EDCD0>]}
+[0m17:17:35.415563 [info ] [Thread-4 (]: 46 of 52 OK created sql table model analytics.mart_arbitrage_recommendations ... [[32mOK[0m in 0.06s]
+[0m17:17:35.415563 [debug] [Thread-4 (]: Finished running node model.atmosync.mart_arbitrage_recommendations
+[0m17:17:35.431743 [debug] [Thread-3 (]: Began running node test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db
+[0m17:17:35.431743 [debug] [Thread-1 (]: Began running node test.atmosync.assert_reroute_only_when_degrading
+[0m17:17:35.431743 [debug] [Thread-2 (]: Began running node test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9
+[0m17:17:35.431743 [debug] [Thread-4 (]: Began running node test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2
+[0m17:17:35.431743 [info ] [Thread-3 (]: 47 of 52 START test accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION  [RUN]
+[0m17:17:35.431743 [info ] [Thread-1 (]: 48 of 52 START test assert_reroute_only_when_degrading ......................... [RUN]
+[0m17:17:35.431743 [info ] [Thread-2 (]: 49 of 52 START test not_null_mart_arbitrage_recommendations_container_id ....... [RUN]
+[0m17:17:35.431743 [info ] [Thread-4 (]: 50 of 52 START test unique_mart_arbitrage_recommendations_container_id ......... [RUN]
+[0m17:17:35.431743 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.not_null_mart_container_health_container_id.96d1a1a02a, now test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db)
+[0m17:17:35.431743 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_mart_shipment_risk_shipment_id.15ff737ab4, now test.atmosync.assert_reroute_only_when_degrading)
+[0m17:17:35.431743 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.atmosync.unique_mart_container_health_container_id.214b8ba00f, now test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9)
+[0m17:17:35.431743 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly model.atmosync.mart_arbitrage_recommendations, now test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2)
+[0m17:17:35.431743 [debug] [Thread-3 (]: Began compiling node test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db
+[0m17:17:35.431743 [debug] [Thread-1 (]: Began compiling node test.atmosync.assert_reroute_only_when_degrading
+[0m17:17:35.431743 [debug] [Thread-2 (]: Began compiling node test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9
+[0m17:17:35.431743 [debug] [Thread-4 (]: Began compiling node test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2
+[0m17:17:35.431743 [debug] [Thread-3 (]: Writing injected SQL for node "test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db"
+[0m17:17:35.431743 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.assert_reroute_only_when_degrading"
+[0m17:17:35.447590 [debug] [Thread-2 (]: Writing injected SQL for node "test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9"
+[0m17:17:35.447590 [debug] [Thread-4 (]: Writing injected SQL for node "test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2"
+[0m17:17:35.447590 [debug] [Thread-3 (]: Began executing node test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db
+[0m17:17:35.447590 [debug] [Thread-1 (]: Began executing node test.atmosync.assert_reroute_only_when_degrading
+[0m17:17:35.447590 [debug] [Thread-2 (]: Began executing node test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9
+[0m17:17:35.447590 [debug] [Thread-3 (]: Writing runtime sql for node "test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db"
+[0m17:17:35.447590 [debug] [Thread-4 (]: Began executing node test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2
+[0m17:17:35.447590 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.assert_reroute_only_when_degrading"
+[0m17:17:35.463364 [debug] [Thread-2 (]: Writing runtime sql for node "test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9"
+[0m17:17:35.463364 [debug] [Thread-4 (]: Writing runtime sql for node "test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2"
+[0m17:17:35.463364 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db"
+[0m17:17:35.463364 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.assert_reroute_only_when_degrading"
+[0m17:17:35.463364 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9"
+[0m17:17:35.463364 [debug] [Thread-3 (]: On test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db: BEGIN
+[0m17:17:35.463364 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2"
+[0m17:17:35.463364 [debug] [Thread-1 (]: On test.atmosync.assert_reroute_only_when_degrading: BEGIN
+[0m17:17:35.463364 [debug] [Thread-2 (]: On test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9: BEGIN
+[0m17:17:35.463364 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:35.463364 [debug] [Thread-4 (]: On test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2: BEGIN
+[0m17:17:35.463364 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:35.463364 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m17:17:35.463364 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m17:17:35.463364 [debug] [Thread-3 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.463364 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.463364 [debug] [Thread-2 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.463364 [debug] [Thread-4 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.463364 [debug] [Thread-3 (]: Using duckdb connection "test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db"
+[0m17:17:35.463364 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.assert_reroute_only_when_degrading"
+[0m17:17:35.463364 [debug] [Thread-2 (]: Using duckdb connection "test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9"
+[0m17:17:35.463364 [debug] [Thread-4 (]: Using duckdb connection "test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2"
+[0m17:17:35.463364 [debug] [Thread-3 (]: On test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        recommended_action as value_field,
+        count(*) as n_records
+
+    from "atmosync"."analytics"."mart_arbitrage_recommendations"
+    group by recommended_action
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'REROUTE','MONITOR','NO_ACTION'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.463364 [debug] [Thread-1 (]: On test.atmosync.assert_reroute_only_when_degrading: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.assert_reroute_only_when_degrading"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Business rule: never recommend REROUTE when the original route would arrive at full quality.
+select * from "atmosync"."analytics"."mart_arbitrage_recommendations"
+where recommended_action = 'REROUTE' and (original_quality_multiplier >= 1.0 or best_benefit_usd <= 0)
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.463364 [debug] [Thread-2 (]: On test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select container_id
+from "atmosync"."analytics"."mart_arbitrage_recommendations"
+where container_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.463364 [debug] [Thread-4 (]: On test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    container_id as unique_field,
+    count(*) as n_records
+
+from "atmosync"."analytics"."mart_arbitrage_recommendations"
+where container_id is not null
+group by container_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.476645 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.476645 [debug] [Thread-2 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.476645 [debug] [Thread-1 (]: SQL status: OK in 0.002 seconds
+[0m17:17:35.476645 [debug] [Thread-4 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.479095 [debug] [Thread-3 (]: On test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db: ROLLBACK
+[0m17:17:35.480221 [debug] [Thread-2 (]: On test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9: ROLLBACK
+[0m17:17:35.481219 [debug] [Thread-1 (]: On test.atmosync.assert_reroute_only_when_degrading: ROLLBACK
+[0m17:17:35.482218 [debug] [Thread-4 (]: On test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2: ROLLBACK
+[0m17:17:35.482218 [debug] [Thread-3 (]: On test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db: Close
+[0m17:17:35.483218 [debug] [Thread-2 (]: On test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9: Close
+[0m17:17:35.483218 [debug] [Thread-1 (]: On test.atmosync.assert_reroute_only_when_degrading: Close
+[0m17:17:35.483218 [debug] [Thread-4 (]: On test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2: Close
+[0m17:17:35.484218 [info ] [Thread-3 (]: 47 of 52 PASS accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION  [[32mPASS[0m in 0.05s]
+[0m17:17:35.484218 [info ] [Thread-2 (]: 49 of 52 PASS not_null_mart_arbitrage_recommendations_container_id ............. [[32mPASS[0m in 0.05s]
+[0m17:17:35.485222 [info ] [Thread-1 (]: 48 of 52 PASS assert_reroute_only_when_degrading ............................... [[32mPASS[0m in 0.05s]
+[0m17:17:35.485222 [info ] [Thread-4 (]: 50 of 52 PASS unique_mart_arbitrage_recommendations_container_id ............... [[32mPASS[0m in 0.05s]
+[0m17:17:35.486674 [debug] [Thread-3 (]: Finished running node test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db
+[0m17:17:35.486674 [debug] [Thread-2 (]: Finished running node test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9
+[0m17:17:35.487681 [debug] [Thread-1 (]: Finished running node test.atmosync.assert_reroute_only_when_degrading
+[0m17:17:35.487681 [debug] [Thread-4 (]: Finished running node test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2
+[0m17:17:35.489679 [debug] [Thread-3 (]: Began running node model.atmosync.mart_executive_kpis
+[0m17:17:35.489679 [info ] [Thread-3 (]: 51 of 52 START sql table model analytics.mart_executive_kpis ................... [RUN]
+[0m17:17:35.490710 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.atmosync.accepted_values_mart_arbitrage_recommendations_recommended_action__REROUTE__MONITOR__NO_ACTION.3c43a7a4db, now model.atmosync.mart_executive_kpis)
+[0m17:17:35.490710 [debug] [Thread-3 (]: Began compiling node model.atmosync.mart_executive_kpis
+[0m17:17:35.492683 [debug] [Thread-3 (]: Writing injected SQL for node "model.atmosync.mart_executive_kpis"
+[0m17:17:35.493680 [debug] [Thread-3 (]: Began executing node model.atmosync.mart_executive_kpis
+[0m17:17:35.495681 [debug] [Thread-3 (]: Writing runtime sql for node "model.atmosync.mart_executive_kpis"
+[0m17:17:35.496679 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_executive_kpis"
+[0m17:17:35.496679 [debug] [Thread-3 (]: On model.atmosync.mart_executive_kpis: BEGIN
+[0m17:17:35.496679 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m17:17:35.497681 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.498681 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_executive_kpis"
+[0m17:17:35.498681 [debug] [Thread-3 (]: On model.atmosync.mart_executive_kpis: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_executive_kpis"} */
+
+    
+
+    create  table
+      "atmosync"."analytics"."mart_executive_kpis__dbt_tmp"
+  
+    
+    as (
+      select count(*) as total_containers,
+       sum(case when c.risk_category = 'LOW' then 1 else 0 end) as healthy_containers,
+       sum(case when c.risk_category in ('MEDIUM', 'HIGH', 'CRITICAL') then 1 else 0 end) as at_risk_containers,
+       sum(case when c.risk_category = 'CRITICAL' then 1 else 0 end) as critical_alerts,
+       sum(case when r.recommended_action = 'REROUTE' then 1 else 0 end) as arbitrage_opportunities,
+       coalesce(sum(case when r.recommended_action = 'REROUTE' then r.best_benefit_usd end), 0) as estimated_benefit_usd
+from "atmosync"."analytics"."int_container_status" c
+join "atmosync"."analytics"."mart_arbitrage_recommendations" r on r.container_id = c.container_id
+    );
+    
+  
+[0m17:17:35.540432 [debug] [Thread-3 (]: SQL status: OK in 0.043 seconds
+[0m17:17:35.540432 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_executive_kpis"
+[0m17:17:35.540432 [debug] [Thread-3 (]: On model.atmosync.mart_executive_kpis: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_executive_kpis"} */
+alter table "atmosync"."analytics"."mart_executive_kpis__dbt_tmp" rename to "mart_executive_kpis"
+[0m17:17:35.540432 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:35.540432 [debug] [Thread-3 (]: On model.atmosync.mart_executive_kpis: COMMIT
+[0m17:17:35.540432 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_executive_kpis"
+[0m17:17:35.540432 [debug] [Thread-3 (]: On model.atmosync.mart_executive_kpis: COMMIT
+[0m17:17:35.540432 [debug] [Thread-3 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.540432 [debug] [Thread-3 (]: Using duckdb connection "model.atmosync.mart_executive_kpis"
+[0m17:17:35.540432 [debug] [Thread-3 (]: On model.atmosync.mart_executive_kpis: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "model.atmosync.mart_executive_kpis"} */
+
+      drop table if exists "atmosync"."analytics"."mart_executive_kpis__dbt_backup" cascade
+    
+[0m17:17:35.540432 [debug] [Thread-3 (]: SQL status: OK in 0.000 seconds
+[0m17:17:35.540432 [debug] [Thread-3 (]: On model.atmosync.mart_executive_kpis: Close
+[0m17:17:35.540432 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '86a2bf86-b9f6-41ce-9535-31603a887d4c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF78EFC90>]}
+[0m17:17:35.540432 [info ] [Thread-3 (]: 51 of 52 OK created sql table model analytics.mart_executive_kpis .............. [[32mOK[0m in 0.05s]
+[0m17:17:35.540432 [debug] [Thread-3 (]: Finished running node model.atmosync.mart_executive_kpis
+[0m17:17:35.556463 [debug] [Thread-1 (]: Began running node test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca
+[0m17:17:35.556463 [info ] [Thread-1 (]: 52 of 52 START test not_null_mart_executive_kpis_total_containers .............. [RUN]
+[0m17:17:35.556463 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.atmosync.assert_reroute_only_when_degrading, now test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca)
+[0m17:17:35.556463 [debug] [Thread-1 (]: Began compiling node test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca
+[0m17:17:35.556463 [debug] [Thread-1 (]: Writing injected SQL for node "test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca"
+[0m17:17:35.556463 [debug] [Thread-1 (]: Began executing node test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca
+[0m17:17:35.556463 [debug] [Thread-1 (]: Writing runtime sql for node "test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca"
+[0m17:17:35.556463 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca"
+[0m17:17:35.556463 [debug] [Thread-1 (]: On test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca: BEGIN
+[0m17:17:35.556463 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m17:17:35.556463 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.556463 [debug] [Thread-1 (]: Using duckdb connection "test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca"
+[0m17:17:35.556463 [debug] [Thread-1 (]: On test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca: /* {"app": "dbt", "dbt_version": "1.12.7", "profile_name": "atmosync", "target_name": "duckdb", "node_id": "test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca"} */
+
+    
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select total_containers
+from "atmosync"."analytics"."mart_executive_kpis"
+where total_containers is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m17:17:35.572596 [debug] [Thread-1 (]: SQL status: OK in 0.001 seconds
+[0m17:17:35.572596 [debug] [Thread-1 (]: On test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca: ROLLBACK
+[0m17:17:35.572596 [debug] [Thread-1 (]: On test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca: Close
+[0m17:17:35.572596 [info ] [Thread-1 (]: 52 of 52 PASS not_null_mart_executive_kpis_total_containers .................... [[32mPASS[0m in 0.02s]
+[0m17:17:35.572596 [debug] [Thread-1 (]: Finished running node test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca
+[0m17:17:35.572596 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:17:35.572596 [debug] [MainThread]: On master: BEGIN
+[0m17:17:35.572596 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m17:17:35.572596 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:17:35.572596 [debug] [MainThread]: On master: COMMIT
+[0m17:17:35.572596 [debug] [MainThread]: Using duckdb connection "master"
+[0m17:17:35.572596 [debug] [MainThread]: On master: COMMIT
+[0m17:17:35.572596 [debug] [MainThread]: SQL status: OK in 0.000 seconds
+[0m17:17:35.572596 [debug] [MainThread]: On master: Close
+[0m17:17:35.572596 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:17:35.572596 [debug] [MainThread]: Connection 'create_atmosync_analytics' was properly closed.
+[0m17:17:35.572596 [debug] [MainThread]: Connection 'list_atmosync_analytics' was properly closed.
+[0m17:17:35.572596 [debug] [MainThread]: Connection 'test.atmosync.not_null_mart_executive_kpis_total_containers.246be279ca' was properly closed.
+[0m17:17:35.572596 [debug] [MainThread]: Connection 'test.atmosync.not_null_mart_arbitrage_recommendations_container_id.aa4e94f0c9' was properly closed.
+[0m17:17:35.572596 [debug] [MainThread]: Connection 'model.atmosync.mart_executive_kpis' was properly closed.
+[0m17:17:35.572596 [debug] [MainThread]: Connection 'test.atmosync.unique_mart_arbitrage_recommendations_container_id.346ac86bf2' was properly closed.
+[0m17:17:35.572596 [info ] [MainThread]: 
+[0m17:17:35.572596 [info ] [MainThread]: Finished running 7 table models, 35 data tests, 10 view models in 0 hours 0 minutes and 3.47 seconds (3.47s).
+[0m17:17:35.572596 [debug] [MainThread]: Command end result
+[0m17:17:35.617702 [debug] [MainThread]: Wrote artifact WritableManifest to D:\sasank personal\infotact\AtmoSync_Control_Center_No_Branding\AtmoSync\dbt_project\target\manifest.json
+[0m17:17:35.617702 [debug] [MainThread]: Wrote artifact SemanticManifest to D:\sasank personal\infotact\AtmoSync_Control_Center_No_Branding\AtmoSync\dbt_project\target\semantic_manifest.json
+[0m17:17:35.617702 [debug] [MainThread]: Wrote artifact OsiDocument to D:\sasank personal\infotact\AtmoSync_Control_Center_No_Branding\AtmoSync\dbt_project\target\osi_document.json
+[0m17:17:35.617702 [debug] [MainThread]: Wrote artifact RunExecutionResult to D:\sasank personal\infotact\AtmoSync_Control_Center_No_Branding\AtmoSync\dbt_project\target\run_results.json
+[0m17:17:35.617702 [info ] [MainThread]: 
+[0m17:17:35.617702 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:17:35.617702 [info ] [MainThread]: 
+[0m17:17:35.617702 [info ] [MainThread]: Done. PASS=52 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=52
+[0m17:17:35.617702 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 7 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m17:17:35.617702 [debug] [MainThread]: Command `dbt build` succeeded at 17:17:35.617702 after 6.36 seconds
+[0m17:17:35.617702 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF5772A90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FED86AD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022FF576B2D0>]}
+[0m17:17:35.617702 [debug] [MainThread]: Flushing usage events
+[0m17:17:38.998594 [debug] [MainThread]: An error was encountered while trying to flush usage events

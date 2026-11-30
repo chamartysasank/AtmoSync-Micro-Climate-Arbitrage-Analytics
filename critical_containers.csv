@@ -1,0 +1,2 @@
+container_id,shipment_id,risk_score,risk_category,quality_window_hours,hours_to_destination,slack_hours,report_label
+CNT-009,SHP-009,91.35213881603998,CRITICAL,2.3316789241928615,29.304196248373202,-26.97251732418034,HEURISTIC risk; SIMULATED data

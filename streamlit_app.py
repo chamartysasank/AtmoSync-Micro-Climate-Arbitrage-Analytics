@@ -1,20 +1,24 @@
-"""AtmoSync supporting web UI (Tableau remains the primary BI dashboard).   streamlit run app/streamlit_app.py
-Navigation is built from app/views/*.py (see app/views/__init__.py)."""
+"""AtmoSync control centre."""
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import streamlit as st
+st.set_page_config(page_title='AtmoSync | Cold-chain intelligence', page_icon='❄️', layout='wide', initial_sidebar_state='expanded')
+from app.context import get_context
+from app.views import discover
+from app.design import theme, hero
 
-st.set_page_config(page_title="AtmoSync Control Center", layout="wide")
-
-from app.context import get_context          # noqa: E402  (after sys.path / page config)
-from app.views import discover               # noqa: E402
-
+theme()
 ctx = get_context()
 views = discover()
-st.sidebar.title("AtmoSync")
-choice = st.sidebar.radio("Navigation", [v.TITLE for v in views], key="nav")
-st.sidebar.caption("Supporting app. Primary BI dashboard: Tableau.")
-st.title("AtmoSync — Micro-Climate Arbitrage Control Center (local preview)")
-st.caption("Data shown is SIMULATED sample data. Scores and forecasts are transparent heuristics, not validated spoilage predictions.")
+st.sidebar.title('AtmoSync')
+st.sidebar.caption('Cold-chain analytics & decision support')
+choice = st.sidebar.radio('Operations workspace', [v.TITLE for v in views], key='nav')
+st.sidebar.divider()
+st.sidebar.caption('Simulated dataset · Decision support prototype. Tableau integration via CSV exports.')
+if choice == 'Overview':
+    hero()
+else:
+    st.title(choice)
+st.caption('Simulated sample data • Heuristic estimates, not validated spoilage predictions.')
 next(v for v in views if v.TITLE == choice).render(ctx)

@@ -1,5 +1,6 @@
 """Risk Forecasting page (Feature 3)."""
 import streamlit as st
+from app.design import status_style
 from analytics.forecast import forecast_risk, forecast_summary, forecast_assumptions, DISCLAIMER
 
 TITLE, ORDER = "Risk Forecasting", 50

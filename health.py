@@ -1,6 +1,7 @@
 """Shipment Health page (Feature 2)."""
 import pandas as pd
 import streamlit as st
+from app.design import status_style
 from analytics.health import health_timeline, current_health, health_summary, save_health_history, load_health_history, CATEGORIES
 
 TITLE, ORDER = "Shipment Health", 40
@@ -25,7 +26,7 @@ def render(ctx):
         col.metric(c, s[c])
     cols[4].metric("Average score", s["average_score"])
     st.subheader("Current health (worst first)")
-    st.dataframe(f[["container_id", "shipment_id", "health_score", "category", "temperature_score", "humidity_score", "vibration_score", "main_driver", "explanation"]].round(1), use_container_width=True)
+    st.dataframe(status_style(f[["container_id", "shipment_id", "health_score", "category", "temperature_score", "humidity_score", "vibration_score", "main_driver", "explanation"]].round(1)), use_container_width=True)
     st.subheader("Health trend")
     ids = st.multiselect("Containers", sorted(tl["container_id"].unique()), default=list(cur["container_id"].head(3)), key="hl_ids")
     if ids:

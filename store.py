@@ -5,7 +5,6 @@ from __future__ import annotations
 from contextlib import contextmanager
 import os
 from pathlib import Path
-import duckdb
 import pandas as pd
 from common.config import load_settings, abs_path
 
@@ -42,6 +41,7 @@ class Store:
 
     @contextmanager
     def connect(self):
+        import duckdb
         self.db_path.parent.mkdir(parents=True, exist_ok=True)
         con = duckdb.connect(str(self.db_path))
         try:

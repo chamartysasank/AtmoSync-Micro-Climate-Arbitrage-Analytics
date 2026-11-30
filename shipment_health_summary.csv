@@ -1,0 +1,13 @@
+container_id,shipment_id,health_score,category,main_driver,report_label
+CNT-009,SHP-009,39.0,Critical,temperature,HEURISTIC health score; SIMULATED data
+CNT-007,SHP-007,85.88,Healthy,temperature,HEURISTIC health score; SIMULATED data
+CNT-010,SHP-010,97.04,Healthy,humidity,HEURISTIC health score; SIMULATED data
+CNT-008,SHP-008,99.67,Healthy,temperature,HEURISTIC health score; SIMULATED data
+CNT-011,SHP-011,99.95,Healthy,temperature,HEURISTIC health score; SIMULATED data
+CNT-004,SHP-004,100.0,Healthy,none,HEURISTIC health score; SIMULATED data
+CNT-001,SHP-001,100.0,Healthy,none,HEURISTIC health score; SIMULATED data
+CNT-002,SHP-002,100.0,Healthy,none,HEURISTIC health score; SIMULATED data
+CNT-005,SHP-005,100.0,Healthy,none,HEURISTIC health score; SIMULATED data
+CNT-006,SHP-006,100.0,Healthy,none,HEURISTIC health score; SIMULATED data
+CNT-003,SHP-003,100.0,Healthy,none,HEURISTIC health score; SIMULATED data
+CNT-012,SHP-012,100.0,Healthy,none,HEURISTIC health score; SIMULATED data

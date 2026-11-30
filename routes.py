@@ -1,6 +1,7 @@
 """Route Intelligence page (Feature 4)."""
 import pandas as pd
 import streamlit as st
+from app.design import status_style
 from analytics.routes import compare_routes, recommend_routes, load_profiles
 from common.config import abs_path
 
@@ -33,8 +34,8 @@ def render(ctx):
     profiles = st.multiselect("Route profiles", sorted(opts["profile_id"].unique()), default=sorted(opts["profile_id"].unique()), key="rt_prof")
     d = opts[(opts["container_id"] == cid) & opts["profile_id"].isin(profiles)].sort_values("net_value_usd", ascending=False)
     st.subheader("All options (ranked by net value)")
-    st.dataframe(d[["market_id", "profile_id", "is_baseline", "distance_km", "travel_hours", "remaining_life_at_arrival_h", "arrival_status",
-                    "exposure_index", "expected_value_usd", "transport_cost_usd", "reroute_fee_usd", "net_value_usd", "benefit_vs_baseline_usd"]].round(1), use_container_width=True)
+    st.dataframe(status_style(d[["market_id", "profile_id", "is_baseline", "distance_km", "travel_hours", "remaining_life_at_arrival_h", "arrival_status",
+                    "exposure_index", "expected_value_usd", "transport_cost_usd", "reroute_fee_usd", "net_value_usd", "benefit_vs_baseline_usd"]].round(1)), use_container_width=True)
     top = d.head(12).assign(option=lambda x: x["market_id"] + " / " + x["profile_id"])
     st.bar_chart(top.set_index("option")["net_value_usd"])
     st.download_button("Download route options (CSV)", opts.to_csv(index=False), "route_options.csv", "text/csv")

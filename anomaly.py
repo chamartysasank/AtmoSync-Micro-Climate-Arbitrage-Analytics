@@ -1,5 +1,6 @@
 """Anomaly Detection page (Feature 1)."""
 import streamlit as st
+from app.design import status_style
 from analytics.anomaly import detect_anomalies, summarize_anomalies, anomaly_kpis
 
 TITLE, ORDER = "Anomaly Detection", 30
@@ -29,5 +30,5 @@ def render(ctx):
     st.subheader("By container"); st.dataframe(summarize_anomalies(f), use_container_width=True)
     st.subheader("By type"); st.bar_chart(f.groupby(["anomaly_type", "severity"]).size().unstack(fill_value=0))
     st.subheader("Flagged readings (with explanation)")
-    st.dataframe(f[["reading_ts", "container_id", "metric", "value", "anomaly_type", "severity", "reason"]], use_container_width=True)
+    st.dataframe(status_style(f[["reading_ts", "container_id", "metric", "value", "anomaly_type", "severity", "reason"]]), use_container_width=True)
     st.download_button("Download anomalies (CSV)", f.to_csv(index=False), "anomalies.csv", "text/csv")

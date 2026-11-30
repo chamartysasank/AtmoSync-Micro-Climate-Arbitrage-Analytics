@@ -1,6 +1,7 @@
 """Alert Centre page (Feature 6)."""
 import pandas as pd
 import streamlit as st
+from app.design import status_style
 from analytics.alert_center import (collect_candidates, sync_alerts, acknowledge, resolve, query_alerts, alert_history, alert_counts,
                                     SEVERITIES, STATUSES, CATEGORIES)
 
@@ -29,7 +30,7 @@ def render(ctx):
     lo, hi = allv["event_time"].min().to_pydatetime(), allv["event_time"].max().to_pydatetime()
     rng = c6.slider("Event time", lo, hi, (lo, hi), key="al_rng") if lo < hi else (lo, hi)
     f = query_alerts(severities=sev, statuses=stat, categories=cat, shipments=ship, containers=cont, date_from=rng[0], date_to=rng[1])
-    st.dataframe(f[["alert_id", "event_time", "container_id", "shipment_id", "category", "severity", "status", "title", "occurrences", "acknowledged_by", "resolved_by"]], use_container_width=True)
+    st.dataframe(status_style(f[["alert_id", "event_time", "container_id", "shipment_id", "category", "severity", "status", "title", "occurrences", "acknowledged_by", "resolved_by"]]), use_container_width=True)
     st.subheader("Manage an alert")
     if len(f):
         aid = st.selectbox("Alert", list(f["alert_id"]), format_func=lambda a: f"{a} - {f.set_index('alert_id').loc[a, 'title']}", key="al_pick")
@@ -41,7 +42,7 @@ def render(ctx):
             if b2.button("Resolve", key="al_res"): resolve(aid, actor=who, note=note); st.rerun()
         except ValueError as e:
             st.error(str(e))
-        st.subheader("History"); st.dataframe(alert_history(alert_id=aid)[["event_ts", "action", "actor", "severity", "note"]], use_container_width=True)
+        st.subheader("History"); st.dataframe(status_style(alert_history(alert_id=aid)[["event_ts", "action", "actor", "severity", "note"]]), use_container_width=True)
     with st.expander("Full alert history"):
         st.dataframe(alert_history(), use_container_width=True)
     st.download_button("Download alerts (CSV)", allv.to_csv(index=False), "alerts.csv", "text/csv")

@@ -1,5 +1,6 @@
 """Data Quality page (Feature 7)."""
 import streamlit as st
+from app.design import status_style
 from ingestion.quality import assess_quality, save_quality_summary
 from common.store import Store
 
@@ -17,7 +18,7 @@ def render(ctx):
     for col, (lab, key) in zip(c, [("Missing values", "missing_values"), ("Invalid readings", "invalid_readings"), ("Out of range", "out_of_range"), ("Duplicates", "duplicates"), ("Missing readings", "missing_readings")]):
         col.metric(lab, s[key])
     sev = st.multiselect("Finding severity", ["CRITICAL", "WARNING", "INFO"], default=["CRITICAL", "WARNING", "INFO"], key="dq_sev")
-    st.subheader("Findings"); st.dataframe(rep.issues[rep.issues["severity"].isin(sev)], use_container_width=True)
+    st.subheader("Findings"); st.dataframe(status_style(rep.issues[rep.issues["severity"].isin(sev)]), use_container_width=True)
     st.subheader("By container (lowest score first)")
     ids = st.multiselect("Containers", sorted(rep.by_container["container_id"]), key="dq_ids")
     bc = rep.by_container[rep.by_container["container_id"].isin(ids)] if ids else rep.by_container

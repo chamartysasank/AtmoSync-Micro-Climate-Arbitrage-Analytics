@@ -1,0 +1,5 @@
+-r requirements.txt
+confluent-kafka>=2.4
+snowflake-connector-python>=3.10
+dbt-snowflake>=1.8,<2
+requests>=2.31

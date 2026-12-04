@@ -13,3 +13,9 @@ dbt_project/target/
 dbt_project/logs/
 dbt_project/dbt_packages/
 .DS_Store
+
+# Phase 2 generated outputs (examples named example_* are kept)
+reports/exports/*
+!reports/exports/example_*
+reports/data_quality/*
+!reports/data_quality/example_*
